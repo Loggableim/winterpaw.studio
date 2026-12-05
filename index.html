@@ -78,6 +78,13 @@
               >GitHub</a
             >
           </div>
+          <div class="hero-meta">
+            <span>Innsbruck, Austria</span>
+            <span>&middot;</span>
+            <span>Local-First &amp; BYOK</span>
+            <span>&middot;</span>
+            <span>Furry-Friendly Indie Forge</span>
+          </div>
         </div>
       </section>
 
@@ -86,242 +93,37 @@
           <div class="section-head">
             <div>
               <h2>Releases &amp; Active Projects</h2>
-              <p>Built for speed, ownership, and zero cloud lock-in.</p>
+              <p>Click any project for details, highlights, and direct links.</p>
             </div>
-            <div class="filter-bar" role="tablist" aria-label="Filter releases">
-              <button class="filter-btn active" type="button" data-filter="all" role="tab">
-                All
-              </button>
-              <button class="filter-btn" type="button" data-filter="apps" role="tab">
-                Apps &amp; AI
-              </button>
-              <button class="filter-btn" type="button" data-filter="games" role="tab">Games</button>
-              <button class="filter-btn" type="button" data-filter="tools" role="tab">
-                Tools &amp; OSS
-              </button>
+            <div class="controls-row">
+              <div class="filter-bar" role="tablist" aria-label="Filter releases">
+                <button class="filter-btn active" type="button" data-filter="all" role="tab">
+                  All
+                </button>
+                <button class="filter-btn" type="button" data-filter="apps" role="tab">
+                  Apps &amp; AI
+                </button>
+                <button class="filter-btn" type="button" data-filter="games" role="tab">
+                  Games
+                </button>
+                <button class="filter-btn" type="button" data-filter="tools" role="tab">
+                  Tools &amp; OSS
+                </button>
+              </div>
+              <div class="search-wrap">
+                <input
+                  class="search-input"
+                  id="release-search"
+                  type="search"
+                  placeholder="Search releases..."
+                  aria-label="Search releases"
+                />
+                <span class="search-kbd" aria-hidden="true">/</span>
+              </div>
             </div>
           </div>
 
-          <div class="release-grid" id="release-grid">
-            <a
-              class="release-card"
-              data-category="apps"
-              href="https://lastbrowser.com"
-              target="_blank"
-              rel="noopener"
-            >
-              <div>
-                <div class="card-top">
-                  <div class="card-icon accent-ice">LB</div>
-                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
-                </div>
-                <h3>LastBrowser</h3>
-                <p>
-                  Local-first desktop browser with vertical tabs, isolated Spaces, native ConPTY
-                  terminal, Chrome MV3 extensions &amp; built-in Sidekick AI sidebar.
-                </p>
-              </div>
-              <div class="tag-row">
-                <span class="tag">Local-First</span>
-                <span class="tag">Electron</span>
-                <span class="tag">GPL-3.0</span>
-              </div>
-            </a>
-
-            <a
-              class="release-card"
-              data-category="apps"
-              href="https://getsidekick.tech"
-              target="_blank"
-              rel="noopener"
-            >
-              <div>
-                <div class="card-top">
-                  <div class="card-icon accent-ice">SK</div>
-                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
-                </div>
-                <h3>Sidekick</h3>
-                <p>
-                  Standalone AI agent desktop with project teams, role templates, tool-approval
-                  workflows, MCP/Composio connectors &amp; BYOK model routing.
-                </p>
-              </div>
-              <div class="tag-row">
-                <span class="tag">AI Agent</span>
-                <span class="tag">BYOK</span>
-                <span class="tag">Windows</span>
-              </div>
-            </a>
-
-            <a
-              class="release-card"
-              data-category="games"
-              href="https://github.com/Loggableim/Craftera"
-              target="_blank"
-              rel="noopener"
-            >
-              <div>
-                <div class="card-top">
-                  <div class="card-icon accent-green">CR</div>
-                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
-                </div>
-                <h3>Craftera</h3>
-                <p>
-                  AI-native UGC game platform with integrated WYSIWYG studio, sandboxed runtime,
-                  isolated saves &amp; multi-LLM game creation workflow.
-                </p>
-              </div>
-              <div class="tag-row">
-                <span class="tag">UGC Platform</span>
-                <span class="tag">AI-Native</span>
-                <span class="tag">BYOK</span>
-              </div>
-            </a>
-
-            <a
-              class="release-card"
-              data-category="apps"
-              href="https://ltth.app"
-              target="_blank"
-              rel="noopener"
-            >
-              <div>
-                <div class="card-top">
-                  <div class="card-icon accent-green">LT</div>
-                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
-                </div>
-                <h3>LTTH</h3>
-                <p>
-                  PupCid&rsquo;s Little TikTool Helper — TikTok LIVE streaming suite with 37
-                  plugins, OBS overlays, alerts, TTS, minigames &amp; OpenAI memory.
-                </p>
-              </div>
-              <div class="tag-row">
-                <span class="tag">Streaming</span>
-                <span class="tag">Node.js</span>
-                <span class="tag">37 Plugins</span>
-              </div>
-            </a>
-
-            <a
-              class="release-card"
-              data-category="apps"
-              href="https://wordstructor.com"
-              target="_blank"
-              rel="noopener"
-            >
-              <div>
-                <div class="card-top">
-                  <div class="card-icon accent-amber">WS</div>
-                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
-                </div>
-                <h3>WordStructor</h3>
-                <p>
-                  Multi-brand AI book studio for writing fiction &amp; nonfiction 100% offline with
-                  local LLMs (Ollama) or cloud providers.
-                </p>
-              </div>
-              <div class="tag-row">
-                <span class="tag">Offline AI</span>
-                <span class="tag">Publishing</span>
-                <span class="tag">Windows</span>
-              </div>
-            </a>
-
-            <a
-              class="release-card"
-              data-category="games"
-              href="https://github.com/Loggableim/parcelblast-site"
-              target="_blank"
-              rel="noopener"
-            >
-              <div>
-                <div class="card-top">
-                  <div class="card-icon accent-amber">PB</div>
-                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
-                </div>
-                <h3>Parcel Blast</h3>
-                <p>
-                  Fast-paced 1v1 puzzle game for Windows. Rotate falling parcel pairs, chain colors
-                  &amp; play solo against Sprinter or head-to-head on local WLAN.
-                </p>
-              </div>
-              <div class="tag-row">
-                <span class="tag">1v1 Puzzle</span>
-                <span class="tag">Local WLAN</span>
-                <span class="tag">Windows</span>
-              </div>
-            </a>
-
-            <a
-              class="release-card"
-              data-category="apps"
-              href="https://github.com/Loggableim/snail-translate"
-              target="_blank"
-              rel="noopener"
-            >
-              <div>
-                <div class="card-top">
-                  <div class="card-icon accent-ice">SN</div>
-                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
-                </div>
-                <h3>Snail Translate</h3>
-                <p>
-                  Two people, two headsets, one language. Live realtime conversation translator with
-                  session-level BYOK &amp; direct P2P APK sharing.
-                </p>
-              </div>
-              <div class="tag-row">
-                <span class="tag">Flutter</span>
-                <span class="tag">Realtime AI</span>
-                <span class="tag">BYOK</span>
-              </div>
-            </a>
-
-            <div class="release-card" data-category="games">
-              <div>
-                <div class="card-top">
-                  <div class="card-icon accent-green">CE</div>
-                  <span class="card-arrow" aria-hidden="true">&#8226;</span>
-                </div>
-                <h3>CEO EMPIRE</h3>
-                <p>
-                  Isometric company simulation built directly on top of the deterministic Craftera
-                  simulation kernel. Currently in active development.
-                </p>
-              </div>
-              <div class="tag-row">
-                <span class="tag">Simulation</span>
-                <span class="tag">Craftera</span>
-                <span class="tag">In Dev</span>
-              </div>
-            </div>
-
-            <a
-              class="release-card"
-              data-category="tools"
-              href="https://github.com/Loggableim/certumsigner"
-              target="_blank"
-              rel="noopener"
-            >
-              <div>
-                <div class="card-top">
-                  <div class="card-icon">CS</div>
-                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
-                </div>
-                <h3>CertumSigner &amp; Dev Tools</h3>
-                <p>
-                  Practical open-source utilities forged along the way — including Certum Cloud Code
-                  Signing GUI, KDPTranslator &amp; Color Helper.
-                </p>
-              </div>
-              <div class="tag-row">
-                <span class="tag">Open Source</span>
-                <span class="tag">Python</span>
-                <span class="tag">Utilities</span>
-              </div>
-            </a>
-          </div>
+          <div class="release-grid" id="release-grid" aria-live="polite"></div>
         </div>
       </section>
 
@@ -330,7 +132,7 @@
           <div class="section-head">
             <div>
               <h2>Forged by Cid in Innsbruck</h2>
-              <p>Independent studio. Furry-friendly. Zero corporate bloat.</p>
+              <p>Independent studio. Built for power users, creators, and gamers.</p>
             </div>
           </div>
           <div class="principles-grid">
@@ -367,29 +169,31 @@
           <div class="section-head">
             <div>
               <h2>Brand Kit &amp; Agent Assets</h2>
-              <p>Official tokens &amp; logo assets for apps and AI agents building under winterpaw.studio.</p>
+              <p>Official logo mark, motion presets, and JSON spec for AI agents &amp; apps.</p>
             </div>
           </div>
           <div class="brand-panel">
             <div>
-              <h3>Machine-Readable Brand Spec</h3>
-              <p>
-                Building an app, launcher, or splash screen for Winterpaw Studio? Pull the official
-                logo mark, palette, and animated logo assets straight from our JSON manifest.
-              </p>
-              <div class="brand-code">
-                Manifest:
-                <a href="./brand/brand.json" target="_blank" rel="noopener"
-                  >https://winterpaw.studio/brand/brand.json</a
-                ><br />
-                Mark PNG:
-                <a href="./assets/winterpaw-mark.png" target="_blank" rel="noopener"
-                  >https://winterpaw.studio/assets/winterpaw-mark.png</a
-                >
+              <div class="motion-stage" id="motion-stage">
+                <img
+                  id="motion-mark"
+                  class="anim-float"
+                  src="./assets/winterpaw-mark.png"
+                  alt="Winterpaw animated preview"
+                />
+              </div>
+              <div class="motion-controls" aria-label="Logo animation preview presets">
+                <button class="motion-btn active" type="button" data-anim="anim-float">
+                  Float
+                </button>
+                <button class="motion-btn" type="button" data-anim="anim-pulse">Frost Pulse</button>
+                <button class="motion-btn" type="button" data-anim="anim-click">Click Pop</button>
+                <button class="motion-btn" type="button" id="stage-bg-toggle">Light BG</button>
               </div>
             </div>
             <div>
-              <h3>Studio Palette <span style="color: var(--text-dim); font-weight: 500; font-size: 0.85rem;">(click to copy)</span></h3>
+              <h3>Studio Palette</h3>
+              <p>Click any swatch to copy the hex token. Agents can pull all assets via JSON.</p>
               <div class="swatch-grid">
                 <button class="swatch-btn" type="button" data-copy="#0C1015">
                   <span class="swatch-dot" style="background: #0c1015"></span>
@@ -420,15 +224,59 @@
                   </span>
                 </button>
               </div>
+              <div class="brand-code">
+                <span>
+                  <a href="./brand/brand.json" target="_blank" rel="noopener"
+                    >https://winterpaw.studio/brand/brand.json</a
+                  >
+                </span>
+                <button
+                  class="motion-btn"
+                  type="button"
+                  id="copy-manifest-btn"
+                  data-copy="https://winterpaw.studio/brand/brand.json"
+                >
+                  Copy URL
+                </button>
+              </div>
             </div>
           </div>
         </div>
       </section>
     </main>
 
+    <div
+      class="modal-backdrop"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-dialog">
+        <div class="modal-head">
+          <div class="modal-title-wrap">
+            <div class="card-icon" id="modal-icon">WP</div>
+            <div>
+              <h3 id="modal-title">Project</h3>
+              <p class="modal-subtitle" id="modal-subtitle">Platform</p>
+            </div>
+          </div>
+          <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">
+            &times;
+          </button>
+        </div>
+        <p class="modal-desc" id="modal-desc"></p>
+        <ul class="modal-highlights" id="modal-highlights"></ul>
+        <div class="tag-row" id="modal-tags"></div>
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </div>
+
     <footer class="site-footer">
       <div class="container footer-inner">
-        <div>&copy; 2026 winterpaw.studio &middot; Dominik &ldquo;Cid&rdquo; Rainer &middot; Innsbruck</div>
+        <div>
+          &copy; 2026 winterpaw.studio &middot; Dominik &ldquo;Cid&rdquo; Rainer &middot; Innsbruck
+        </div>
         <div class="footer-links">
           <a href="https://dominik.in" target="_blank" rel="noopener">dominik.in</a>
           <a href="https://pawsunited.info" target="_blank" rel="noopener">PAWS UNITED</a>
