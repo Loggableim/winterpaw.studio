@@ -1,0 +1,22 @@
+{
+  "studio": "winterpaw.studio",
+  "tagline": "Software that clicks.",
+  "founder": "Dominik \"Cid\" Rainer",
+  "location": "Innsbruck, Austria",
+  "website": "https://winterpaw.studio",
+  "github": "https://github.com/Loggableim",
+  "colors": {
+    "obsidian_night": "#0C1015",
+    "slate_fur": "#1A2129",
+    "alpine_pine": "#2D7A43",
+    "alpine_pine_bright": "#3EA35B",
+    "glacier_eye": "#4FC3F7",
+    "bandana_violet": "#6A2C91"
+  },
+  "assets": {
+    "logo_full": "https://winterpaw.studio/logo.png",
+    "mark_transparent": "https://winterpaw.studio/assets/winterpaw-mark.png",
+    "favicon": "https://winterpaw.studio/favicon.png",
+    "animations": []
+  }
+}

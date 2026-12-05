@@ -4,90 +4,440 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>winterpaw.studio — Software that clicks.</title>
-    <meta name="description" content="Independent software, local-first AI tools & indie games forged by Cid." />
-    <style>
-      :root {
-        color-scheme: dark;
-      }
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        margin: 0;
-        min-height: 100vh;
-        display: grid;
-        place-items: center;
-        background: radial-gradient(circle at 50% 25%, #16222c 0%, #0d1117 65%);
-        color: #e6edf3;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-        padding: 2rem;
-      }
-      main {
-        max-width: 560px;
-        text-align: center;
-      }
-      .card {
-        background: rgba(255, 255, 255, 0.03);
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 20px;
-        padding: 2.5rem 2rem;
-        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
-      }
-      .logo {
-        max-width: 320px;
-        width: 100%;
-        height: auto;
-        border-radius: 14px;
-        background: #ffffff;
-        padding: 0.75rem 1rem;
-        margin-bottom: 1.5rem;
-      }
-      p {
-        margin: 0 0 1.5rem;
-        color: #9ba7b4;
-        line-height: 1.6;
-      }
-      .links {
-        display: flex;
-        gap: 0.75rem;
-        justify-content: center;
-        flex-wrap: wrap;
-      }
-      a {
-        color: #e6edf3;
-        text-decoration: none;
-        padding: 0.6rem 1.1rem;
-        border-radius: 10px;
-        border: 1px solid rgba(255, 255, 255, 0.14);
-        font-size: 0.92rem;
-        font-weight: 500;
-        transition: border-color 0.15s ease, background 0.15s ease;
-      }
-      a.primary {
-        background: #2d7a43;
-        border-color: #2d7a43;
-      }
-      a:hover {
-        border-color: #4fc3f7;
-      }
-    </style>
+    <meta
+      name="description"
+      content="winterpaw.studio is Cid's independent software & game forge in Innsbruck — local-first desktop apps, AI agents, streaming tools, and indie games."
+    />
+    <meta property="og:title" content="winterpaw.studio — Software that clicks." />
+    <meta
+      property="og:description"
+      content="Local-first apps, AI agents & indie games forged by Cid in Innsbruck."
+    />
+    <meta property="og:image" content="https://winterpaw.studio/logo.png" />
+    <meta property="og:url" content="https://winterpaw.studio/" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <main>
-      <div class="card">
-        <img class="logo" src="./logo.png" alt="winterpaw.studio — Software that clicks." />
-        <p>
-          Independent desktop apps, local-first AI tools &amp; indie games forged by Cid in Innsbruck.
-          Full studio hub launching soon.
-        </p>
-        <div class="links">
-          <a class="primary" href="https://github.com/Loggableim">GitHub</a>
-          <a href="https://lastbrowser.com">LastBrowser</a>
-          <a href="https://getsidekick.tech">Sidekick</a>
-          <a href="https://ltth.app">LTTH</a>
-          <a href="https://dominik.in">dominik.in</a>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand-link" href="#top" id="nav-brand">
+          <img src="./assets/winterpaw-mark.png" alt="winterpaw.studio mascot" />
+          <span>winterpaw<span class="dot-studio">.studio</span></span>
+        </a>
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          Menu
+        </button>
+        <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+          <a href="#releases">Releases</a>
+          <a href="#principles">Studio</a>
+          <a href="#brand-kit">Brand Kit</a>
+          <a href="https://pawsunited.info" target="_blank" rel="noopener">Community</a>
+          <a href="https://github.com/Loggableim" target="_blank" rel="noopener">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <img
+            class="hero-mark"
+            src="./assets/winterpaw-mark.png"
+            alt="Winterpaw Studio logo mark"
+            width="118"
+            height="137"
+          />
+          <h1>winterpaw<span class="dot-studio">.studio</span></h1>
+          <p class="hero-tagline">
+            <strong>Software that clicks.</strong> Local-first desktop apps, AI agents &amp; indie
+            games forged by Cid in Innsbruck.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#releases" id="cta-releases">Explore Releases</a>
+            <a
+              class="btn btn-secondary"
+              href="https://github.com/Loggableim"
+              target="_blank"
+              rel="noopener"
+              id="cta-github"
+              >GitHub</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="releases">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Releases &amp; Active Projects</h2>
+              <p>Built for speed, ownership, and zero cloud lock-in.</p>
+            </div>
+            <div class="filter-bar" role="tablist" aria-label="Filter releases">
+              <button class="filter-btn active" type="button" data-filter="all" role="tab">
+                All
+              </button>
+              <button class="filter-btn" type="button" data-filter="apps" role="tab">
+                Apps &amp; AI
+              </button>
+              <button class="filter-btn" type="button" data-filter="games" role="tab">Games</button>
+              <button class="filter-btn" type="button" data-filter="tools" role="tab">
+                Tools &amp; OSS
+              </button>
+            </div>
+          </div>
+
+          <div class="release-grid" id="release-grid">
+            <a
+              class="release-card"
+              data-category="apps"
+              href="https://lastbrowser.com"
+              target="_blank"
+              rel="noopener"
+            >
+              <div>
+                <div class="card-top">
+                  <div class="card-icon accent-ice">LB</div>
+                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+                <h3>LastBrowser</h3>
+                <p>
+                  Local-first desktop browser with vertical tabs, isolated Spaces, native ConPTY
+                  terminal, Chrome MV3 extensions &amp; built-in Sidekick AI sidebar.
+                </p>
+              </div>
+              <div class="tag-row">
+                <span class="tag">Local-First</span>
+                <span class="tag">Electron</span>
+                <span class="tag">GPL-3.0</span>
+              </div>
+            </a>
+
+            <a
+              class="release-card"
+              data-category="apps"
+              href="https://getsidekick.tech"
+              target="_blank"
+              rel="noopener"
+            >
+              <div>
+                <div class="card-top">
+                  <div class="card-icon accent-ice">SK</div>
+                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+                <h3>Sidekick</h3>
+                <p>
+                  Standalone AI agent desktop with project teams, role templates, tool-approval
+                  workflows, MCP/Composio connectors &amp; BYOK model routing.
+                </p>
+              </div>
+              <div class="tag-row">
+                <span class="tag">AI Agent</span>
+                <span class="tag">BYOK</span>
+                <span class="tag">Windows</span>
+              </div>
+            </a>
+
+            <a
+              class="release-card"
+              data-category="games"
+              href="https://github.com/Loggableim/Craftera"
+              target="_blank"
+              rel="noopener"
+            >
+              <div>
+                <div class="card-top">
+                  <div class="card-icon accent-green">CR</div>
+                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+                <h3>Craftera</h3>
+                <p>
+                  AI-native UGC game platform with integrated WYSIWYG studio, sandboxed runtime,
+                  isolated saves &amp; multi-LLM game creation workflow.
+                </p>
+              </div>
+              <div class="tag-row">
+                <span class="tag">UGC Platform</span>
+                <span class="tag">AI-Native</span>
+                <span class="tag">BYOK</span>
+              </div>
+            </a>
+
+            <a
+              class="release-card"
+              data-category="apps"
+              href="https://ltth.app"
+              target="_blank"
+              rel="noopener"
+            >
+              <div>
+                <div class="card-top">
+                  <div class="card-icon accent-green">LT</div>
+                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+                <h3>LTTH</h3>
+                <p>
+                  PupCid&rsquo;s Little TikTool Helper — TikTok LIVE streaming suite with 37
+                  plugins, OBS overlays, alerts, TTS, minigames &amp; OpenAI memory.
+                </p>
+              </div>
+              <div class="tag-row">
+                <span class="tag">Streaming</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">37 Plugins</span>
+              </div>
+            </a>
+
+            <a
+              class="release-card"
+              data-category="apps"
+              href="https://wordstructor.com"
+              target="_blank"
+              rel="noopener"
+            >
+              <div>
+                <div class="card-top">
+                  <div class="card-icon accent-amber">WS</div>
+                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+                <h3>WordStructor</h3>
+                <p>
+                  Multi-brand AI book studio for writing fiction &amp; nonfiction 100% offline with
+                  local LLMs (Ollama) or cloud providers.
+                </p>
+              </div>
+              <div class="tag-row">
+                <span class="tag">Offline AI</span>
+                <span class="tag">Publishing</span>
+                <span class="tag">Windows</span>
+              </div>
+            </a>
+
+            <a
+              class="release-card"
+              data-category="games"
+              href="https://github.com/Loggableim/parcelblast-site"
+              target="_blank"
+              rel="noopener"
+            >
+              <div>
+                <div class="card-top">
+                  <div class="card-icon accent-amber">PB</div>
+                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+                <h3>Parcel Blast</h3>
+                <p>
+                  Fast-paced 1v1 puzzle game for Windows. Rotate falling parcel pairs, chain colors
+                  &amp; play solo against Sprinter or head-to-head on local WLAN.
+                </p>
+              </div>
+              <div class="tag-row">
+                <span class="tag">1v1 Puzzle</span>
+                <span class="tag">Local WLAN</span>
+                <span class="tag">Windows</span>
+              </div>
+            </a>
+
+            <a
+              class="release-card"
+              data-category="apps"
+              href="https://github.com/Loggableim/snail-translate"
+              target="_blank"
+              rel="noopener"
+            >
+              <div>
+                <div class="card-top">
+                  <div class="card-icon accent-ice">SN</div>
+                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+                <h3>Snail Translate</h3>
+                <p>
+                  Two people, two headsets, one language. Live realtime conversation translator with
+                  session-level BYOK &amp; direct P2P APK sharing.
+                </p>
+              </div>
+              <div class="tag-row">
+                <span class="tag">Flutter</span>
+                <span class="tag">Realtime AI</span>
+                <span class="tag">BYOK</span>
+              </div>
+            </a>
+
+            <div class="release-card" data-category="games">
+              <div>
+                <div class="card-top">
+                  <div class="card-icon accent-green">CE</div>
+                  <span class="card-arrow" aria-hidden="true">&#8226;</span>
+                </div>
+                <h3>CEO EMPIRE</h3>
+                <p>
+                  Isometric company simulation built directly on top of the deterministic Craftera
+                  simulation kernel. Currently in active development.
+                </p>
+              </div>
+              <div class="tag-row">
+                <span class="tag">Simulation</span>
+                <span class="tag">Craftera</span>
+                <span class="tag">In Dev</span>
+              </div>
+            </div>
+
+            <a
+              class="release-card"
+              data-category="tools"
+              href="https://github.com/Loggableim/certumsigner"
+              target="_blank"
+              rel="noopener"
+            >
+              <div>
+                <div class="card-top">
+                  <div class="card-icon">CS</div>
+                  <span class="card-arrow" aria-hidden="true">&#8599;</span>
+                </div>
+                <h3>CertumSigner &amp; Dev Tools</h3>
+                <p>
+                  Practical open-source utilities forged along the way — including Certum Cloud Code
+                  Signing GUI, KDPTranslator &amp; Color Helper.
+                </p>
+              </div>
+              <div class="tag-row">
+                <span class="tag">Open Source</span>
+                <span class="tag">Python</span>
+                <span class="tag">Utilities</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="principles">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Forged by Cid in Innsbruck</h2>
+              <p>Independent studio. Furry-friendly. Zero corporate bloat.</p>
+            </div>
+          </div>
+          <div class="principles-grid">
+            <article class="principle-card">
+              <div class="kicker">01 / Ownership</div>
+              <h3>Local-First &amp; Private</h3>
+              <p>
+                Your sessions, saves, books, and configurations stay on your machine. No forced
+                accounts, no hidden telemetry.
+              </p>
+            </article>
+            <article class="principle-card">
+              <div class="kicker">02 / Freedom</div>
+              <h3>Bring Your Own Model</h3>
+              <p>
+                Plug in Ollama locally or your own OpenAI, Gemini, or Anthropic API keys — never
+                trapped in opaque subscription wrappers.
+              </p>
+            </article>
+            <article class="principle-card">
+              <div class="kicker">03 / Craft</div>
+              <h3>Built to Ship &amp; Play</h3>
+              <p>
+                From Electron &amp; Python desktop engines to Flutter mobile apps and multiplayer
+                game communities like PAWS UNITED.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" id="brand-kit">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Brand Kit &amp; Agent Assets</h2>
+              <p>Official tokens &amp; logo assets for apps and AI agents building under winterpaw.studio.</p>
+            </div>
+          </div>
+          <div class="brand-panel">
+            <div>
+              <h3>Machine-Readable Brand Spec</h3>
+              <p>
+                Building an app, launcher, or splash screen for Winterpaw Studio? Pull the official
+                logo mark, palette, and animated logo assets straight from our JSON manifest.
+              </p>
+              <div class="brand-code">
+                Manifest:
+                <a href="./brand/brand.json" target="_blank" rel="noopener"
+                  >https://winterpaw.studio/brand/brand.json</a
+                ><br />
+                Mark PNG:
+                <a href="./assets/winterpaw-mark.png" target="_blank" rel="noopener"
+                  >https://winterpaw.studio/assets/winterpaw-mark.png</a
+                >
+              </div>
+            </div>
+            <div>
+              <h3>Studio Palette <span style="color: var(--text-dim); font-weight: 500; font-size: 0.85rem;">(click to copy)</span></h3>
+              <div class="swatch-grid">
+                <button class="swatch-btn" type="button" data-copy="#0C1015">
+                  <span class="swatch-dot" style="background: #0c1015"></span>
+                  <span class="swatch-meta">
+                    <span class="swatch-hex">#0C1015</span>
+                    <span class="swatch-name">Obsidian Night</span>
+                  </span>
+                </button>
+                <button class="swatch-btn" type="button" data-copy="#2D7A43">
+                  <span class="swatch-dot" style="background: #2d7a43"></span>
+                  <span class="swatch-meta">
+                    <span class="swatch-hex">#2D7A43</span>
+                    <span class="swatch-name">Alpine Pine</span>
+                  </span>
+                </button>
+                <button class="swatch-btn" type="button" data-copy="#4FC3F7">
+                  <span class="swatch-dot" style="background: #4fc3f7"></span>
+                  <span class="swatch-meta">
+                    <span class="swatch-hex">#4FC3F7</span>
+                    <span class="swatch-name">Glacier Eye</span>
+                  </span>
+                </button>
+                <button class="swatch-btn" type="button" data-copy="#6A2C91">
+                  <span class="swatch-dot" style="background: #6a2c91"></span>
+                  <span class="swatch-meta">
+                    <span class="swatch-hex">#6A2C91</span>
+                    <span class="swatch-name">Bandana Violet</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>&copy; 2026 winterpaw.studio &middot; Dominik &ldquo;Cid&rdquo; Rainer &middot; Innsbruck</div>
+        <div class="footer-links">
+          <a href="https://dominik.in" target="_blank" rel="noopener">dominik.in</a>
+          <a href="https://pawsunited.info" target="_blank" rel="noopener">PAWS UNITED</a>
+          <a href="https://github.com/Loggableim" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:rainer@dominik.in">rainer@dominik.in</a>
         </div>
       </div>
-    </main>
+    </footer>
+
+    <script src="./app.js"></script>
   </body>
 </html>
