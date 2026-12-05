@@ -55,14 +55,12 @@
     stageBgToggle.textContent = isLight ? "Dark BG" : "Light BG";
   });
 
-  // Homepage release catalog (loaded from ./data/releases.json)
-  const grid = document.getElementById("release-grid");
+  // Gaming-only showcase grid (loaded from ./data/releases.json)
+  const grid = document.getElementById("game-grid");
   if (!grid) return;
 
-  const filterButtons = document.querySelectorAll(".filter-btn");
-  const searchInput = document.getElementById("release-search");
-  const modal = document.getElementById("project-modal");
-  const modalIcon = document.getElementById("modal-icon");
+  const modal = document.getElementById("game-modal");
+  const modalImage = document.getElementById("modal-image");
   const modalTitle = document.getElementById("modal-title");
   const modalSubtitle = document.getElementById("modal-subtitle");
   const modalDesc = document.getElementById("modal-desc");
@@ -71,72 +69,52 @@
   const modalActions = document.getElementById("modal-actions");
   const modalClose = document.getElementById("modal-close");
 
-  let releases = [];
-  let activeCategory = "all";
-  let searchQuery = "";
+  let games = [];
 
-  function renderCards() {
-    const q = searchQuery.trim().toLowerCase();
-    const filtered = releases.filter((item) => {
-      const catOk = activeCategory === "all" || item.category === activeCategory;
-      if (!catOk) return false;
-      if (!q) return true;
-      const haystack = `${item.name} ${item.summary} ${item.tags.join(" ")} ${item.platform} ${item.status}`.toLowerCase();
-      return haystack.includes(q);
-    });
-
-    if (filtered.length === 0) {
-      grid.innerHTML = `<div class="empty-state">No releases matched &ldquo;${q.replace(/</g, "&lt;")}&rdquo;. Try another keyword or switch back to <strong>All</strong>.</div>`;
-      return;
-    }
-
-    grid.innerHTML = filtered
-      .map((item) => {
-        const isSoon = item.status.toLowerCase().includes("coming");
+  function renderGames() {
+    grid.innerHTML = games
+      .map((game) => {
+        const isSoon = game.status.toLowerCase().includes("coming");
         return `
-      <button class="release-card" type="button" data-id="${item.id}">
-        <div>
-          <div class="card-top">
-            <div class="card-icon ${item.accent || ""}">${item.code}</div>
-            <span class="card-status ${isSoon ? "coming-soon" : ""}">${item.status}</span>
-          </div>
-          <h3>${item.name}</h3>
-          <p>${item.summary}</p>
+      <button class="game-card" type="button" data-id="${game.id}">
+        <div class="game-card-media">
+          <img src="${game.image}" alt="${game.name} key art" loading="lazy" />
+          <span class="game-badge ${isSoon ? "is-soon" : ""}">${game.status}</span>
         </div>
-        <div class="tag-row">
-          ${item.tags.map((t) => `<span class="tag">${t}</span>`).join("")}
-        </div>
+        <div class="game-kicker">${game.genre}</div>
+        <h3>${game.name}</h3>
+        <p>${game.summary}</p>
       </button>
     `;
       })
       .join("");
 
-    grid.querySelectorAll(".release-card").forEach((card) => {
+    grid.querySelectorAll(".game-card").forEach((card) => {
       card.addEventListener("click", () => {
-        const project = releases.find((r) => r.id === card.dataset.id);
-        if (project) openModal(project);
+        const game = games.find((g) => g.id === card.dataset.id);
+        if (game) openModal(game);
       });
     });
   }
 
-  function openModal(project) {
+  function openModal(game) {
     if (!modal) return;
-    modalIcon.className = `card-icon ${project.accent || ""}`;
-    modalIcon.textContent = project.code;
-    modalTitle.textContent = project.name;
-    modalSubtitle.textContent = `${project.status} · ${project.platform}`;
-    modalDesc.textContent = project.summary;
-    modalHighlights.innerHTML = project.highlights.map((h) => `<li>${h}</li>`).join("");
-    modalTags.innerHTML = project.tags.map((t) => `<span class="tag">${t}</span>`).join("");
+    modalImage.src = game.gallery || game.image;
+    modalImage.alt = `${game.name} artwork`;
+    modalTitle.textContent = game.name;
+    modalSubtitle.textContent = `${game.status} · ${game.platform}`;
+    modalDesc.textContent = game.summary;
+    modalHighlights.innerHTML = game.highlights.map((h) => `<li>${h}</li>`).join("");
+    modalTags.innerHTML = game.tags.map((t) => `<span class="tag">${t}</span>`).join("");
     modalActions.innerHTML =
-      project.links && project.links.length > 0
-        ? project.links
+      game.links && game.links.length > 0
+        ? game.links
             .map(
               (l) =>
-                `<a class="btn ${l.primary ? "btn-primary" : "btn-secondary"}" href="${l.url}" target="_blank" rel="noopener">${l.label} &#8599;</a>`
+                `<a class="pill-btn ${l.primary ? "pill-green" : "pill-outline-white"}" href="${l.url}" target="_blank" rel="noopener">${l.label} &#8599;</a>`
             )
             .join("")
-        : `<span class="tag">Coming Soon</span>`;
+        : `<span class="tag">In Development &middot; Coming Soon</span>`;
 
     modal.classList.add("open");
     document.body.classList.add("modal-open");
@@ -157,30 +135,7 @@
   }
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      closeModal();
-    } else if (
-      e.key === "/" &&
-      document.activeElement !== searchInput &&
-      !modal?.classList.contains("open")
-    ) {
-      e.preventDefault();
-      searchInput?.focus();
-    }
-  });
-
-  filterButtons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      activeCategory = btn.dataset.filter || "all";
-      filterButtons.forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      renderCards();
-    });
-  });
-
-  searchInput?.addEventListener("input", (e) => {
-    searchQuery = e.target.value;
-    renderCards();
+    if (e.key === "Escape") closeModal();
   });
 
   fetch("./data/releases.json")
@@ -189,10 +144,10 @@
       return res.json();
     })
     .then((data) => {
-      releases = Array.isArray(data) ? data : [];
-      renderCards();
+      games = Array.isArray(data) ? data : [];
+      renderGames();
     })
     .catch(() => {
-      grid.innerHTML = `<div class="empty-state">Could not load releases catalog. View all projects on <a href="https://github.com/Loggableim" style="color: var(--brand-ice);">GitHub</a>.</div>`;
+      grid.innerHTML = `<p style="color: var(--ink-muted);">Unable to load games list right now.</p>`;
     });
 })();

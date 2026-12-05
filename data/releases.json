@@ -1,136 +1,38 @@
 [
   {
-    "id": "lastbrowser",
-    "code": "LB",
-    "accent": "accent-ice",
-    "name": "LastBrowser",
-    "category": "apps",
-    "status": "Live",
-    "platform": "Windows & Linux Preview · GPL-3.0",
-    "summary": "Local-first desktop browser with vertical tabs, isolated Spaces, native ConPTY terminal & built-in Sidekick AI sidebar.",
-    "highlights": [
-      "Isolated multi-account Spaces with separate cookies, storage & session snapshots",
-      "Built-in PowerShell/CMD ConPTY terminal and Chrome MV3 extension support",
-      "Integrated Sidekick AI sidebar + MCP Hub with zero hidden cloud telemetry"
-    ],
-    "tags": ["Local-First", "Electron", "GPL-3.0"],
-    "links": [
-      { "label": "Visit lastbrowser.com", "url": "https://lastbrowser.com", "primary": true },
-      { "label": "GitHub", "url": "https://github.com/Loggableim/lastbrowser" }
-    ]
-  },
-  {
-    "id": "sidekick",
-    "code": "SK",
-    "accent": "accent-ice",
-    "name": "Sidekick",
-    "category": "apps",
-    "status": "Live",
-    "platform": "Windows Desktop · BYOK",
-    "summary": "Standalone AI agent desktop with project teams, role templates, tool-approval workflows & MCP/Composio connectors.",
-    "highlights": [
-      "Organize multi-agent project teams with customizable role templates",
-      "Explicit approval flow before agents run external tools or connectors",
-      "Connect your own LLM providers, MCP servers, and Composio integrations"
-    ],
-    "tags": ["AI Agent", "BYOK", "Windows"],
-    "links": [
-      { "label": "Visit getsidekick.tech", "url": "https://getsidekick.tech", "primary": true }
-    ]
-  },
-  {
-    "id": "ltth",
-    "code": "LT",
-    "accent": "accent-green",
-    "name": "LTTH",
-    "category": "apps",
-    "status": "Live",
-    "platform": "Windows / Node.js · 37 Plugins",
-    "summary": "PupCid's Little TikTool Helper — TikTok LIVE streaming suite with OBS overlays, alerts, TTS, minigames & OpenAI memory.",
-    "highlights": [
-      "37 modular plugins covering OBS overlays, TTS voices, chat commands & donation minigames",
-      "Real-time Socket.IO architecture with Go launcher and ~2,400 unit tests",
-      "OpenAI integration with persistent vector memory for interactive LIVE streams"
-    ],
-    "tags": ["Streaming", "Node.js", "37 Plugins"],
-    "links": [
-      { "label": "Visit ltth.app", "url": "https://ltth.app", "primary": true },
-      { "label": "GitHub", "url": "https://github.com/Loggableim/ltth.app" }
-    ]
-  },
-  {
-    "id": "wordstructor",
-    "code": "WS",
-    "accent": "accent-amber",
-    "name": "WordStructor",
-    "category": "apps",
-    "status": "Live",
-    "platform": "Windows Desktop · Offline AI",
-    "summary": "Multi-brand AI book studio for writing complete fiction & nonfiction books 100% offline with local LLMs (Ollama).",
-    "highlights": [
-      "Supports 100% offline local Ollama models as well as OpenAI & DeepSeek",
-      "HWID licensing, 14-day trial, and 30-day offline cache built in",
-      "Built for authors and publishers who want full control over manuscripts and models"
-    ],
-    "tags": ["Offline AI", "Publishing", "Windows"],
-    "links": [
-      { "label": "Visit wordstructor.com", "url": "https://wordstructor.com", "primary": true }
-    ]
-  },
-  {
     "id": "parcel-blast",
-    "code": "PB",
-    "accent": "accent-amber",
     "name": "Parcel Blast",
-    "category": "games",
-    "status": "Live",
+    "genre": "1v1 Arcade Puzzle",
+    "status": "Live Now",
     "platform": "Windows · Solo & Local WLAN",
-    "summary": "Fast-paced 1v1 puzzle game for Windows — rotate falling parcel pairs, trigger color chains & rattle your opponent's stack.",
+    "image": "./assets/games/parcel-blast-hero.webp",
+    "gallery": "./assets/games/parcel-blast-match.webp",
+    "summary": "Rotate falling parcel pairs, trigger explosive color chains, and rattle your rival's stack. Play solo against Sprinter or go head-to-head on local WLAN.",
     "highlights": [
-      "Snappy arcade color-chain combos designed for quick competitive rounds",
-      "Play solo against Sprinter AI or head-to-head on the same local WLAN",
-      "Zero microtransactions, zero always-online DRM"
+      "Fast-paced falling-parcel color chains with crisp tactile feedback",
+      "Solo mode against Sprinter AI or local 1v1 WLAN multiplayer",
+      "Built for instant rounds — zero microtransactions, zero always-online DRM"
     ],
     "tags": ["1v1 Puzzle", "Local WLAN", "Windows"],
     "links": [
-      { "label": "Visit parcelblast.com", "url": "https://parcelblast.com", "primary": true }
-    ]
-  },
-  {
-    "id": "color-helper",
-    "code": "CH",
-    "accent": "accent-green",
-    "name": "Color Helper",
-    "category": "tools",
-    "status": "Live",
-    "platform": "Web App · Free Utility",
-    "summary": "Free browser-based color toolkit for designers, developers, and creators — color picker, palette generator & contrast checker.",
-    "highlights": [
-      "Instant color picking, palette generation, and WCAG contrast checking in the browser",
-      "Zero signup, zero bloat — built to open fast and get out of your way",
-      "Open-source Astro web app hosted for everyone"
-    ],
-    "tags": ["Web Tool", "Design", "Open Source"],
-    "links": [
-      { "label": "Visit color-helper.com", "url": "https://color-helper.com", "primary": true },
-      { "label": "GitHub", "url": "https://github.com/Loggableim/color-helper" }
+      { "label": "Play at parcelblast.com", "url": "https://parcelblast.com", "primary": true }
     ]
   },
   {
     "id": "ceo-empire",
-    "code": "CE",
-    "accent": "accent-green",
     "name": "CEO EMPIRE",
-    "category": "games",
+    "genre": "Isometric Company Simulation",
     "status": "Coming Soon",
-    "platform": "Desktop · Isometric Simulation",
-    "summary": "Isometric company simulation built on a deterministic simulation kernel. Currently in active development at Winterpaw Studio.",
+    "platform": "Windows / Desktop · In Development",
+    "image": "./assets/games/ceo-empire-hero.webp",
+    "gallery": "./assets/games/ceo-empire-hero.webp",
+    "summary": "Build, scale, and automate your own isometric company headquarters from a tiny garage team to a bustling multi-floor powerhouse.",
     "highlights": [
-      "Deep isometric business and operations simulation built from the ground up",
-      "Deterministic tick & state-hash architecture for fair speed controls & saves",
-      "In active development — stay tuned for upcoming playtests"
+      "Deep isometric office layout, teams, server rooms, and operations management",
+      "Powered by our custom deterministic simulation engine for rock-solid speed & saves",
+      "Currently in active development at Winterpaw Studio"
     ],
-    "tags": ["Simulation", "Indie Game", "Coming Soon"],
+    "tags": ["Simulation", "Isometric", "Coming Soon"],
     "links": []
   }
 ]

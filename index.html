@@ -3,24 +3,24 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>winterpaw.studio — Software that clicks.</title>
+    <title>Winterpaw Studio — Makers of Parcel Blast &amp; CEO EMPIRE</title>
     <meta
       name="description"
-      content="Winterpaw Studio is an independent software and game studio forged by Cid in Innsbruck — local-first desktop apps, AI tools, and indie games."
+      content="Winterpaw Studio is an independent game studio forged by Cid in Innsbruck — makers of Parcel Blast and CEO EMPIRE."
     />
-    <meta property="og:title" content="winterpaw.studio — Software that clicks." />
+    <meta property="og:title" content="Winterpaw Studio — Games that click." />
     <meta
       property="og:description"
-      content="Independent desktop apps, local-first AI tools & indie games forged by Cid in Innsbruck."
+      content="Independent game studio in Innsbruck. Makers of Parcel Blast and CEO EMPIRE."
     />
-    <meta property="og:image" content="https://winterpaw.studio/logo.png" />
+    <meta property="og:image" content="https://winterpaw.studio/assets/hero-games.webp" />
     <meta property="og:url" content="https://winterpaw.studio/" />
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/png" href="./favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
@@ -28,10 +28,19 @@
   <body>
     <header class="site-header">
       <div class="container nav-inner">
-        <a class="brand-link" href="./" id="nav-brand">
-          <img src="./assets/winterpaw-mark.png" alt="winterpaw.studio mascot" />
-          <span>winterpaw<span class="dot-studio">.studio</span></span>
-        </a>
+        <div class="nav-left">
+          <a class="brand-link" href="./" id="nav-brand">
+            <img src="./assets/winterpaw-mark.png" alt="Winterpaw Studio mascot" />
+            <span>winterpaw<span class="dot-studio">.studio</span></span>
+          </a>
+          <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+            <a href="#games">Games</a>
+            <a href="#spotlight">Spotlight</a>
+            <a href="#about">About Us</a>
+            <a href="./brand/">Brand Kit</a>
+            <a href="mailto:hello@winterpaw.studio">Support</a>
+          </nav>
+        </div>
         <button
           class="nav-toggle"
           id="nav-toggle"
@@ -41,166 +50,147 @@
         >
           Menu
         </button>
-        <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
-          <a href="#releases">Releases</a>
-          <a href="#principles">Studio</a>
-          <a href="./brand/">Brand Kit</a>
-          <a href="https://github.com/Loggableim" target="_blank" rel="noopener">GitHub</a>
-          <a href="mailto:hello@winterpaw.studio">Contact</a>
-        </nav>
       </div>
     </header>
 
     <main id="top">
-      <section class="hero">
-        <div class="hero-glow" aria-hidden="true"></div>
-        <div class="container hero-content">
+      <!-- Full-Bleed Supercell-style Hero -->
+      <section class="sc-hero">
+        <div class="sc-hero-content">
           <img
-            class="hero-mark"
+            class="sc-hero-mark"
             src="./assets/winterpaw-mark.png"
-            alt="Winterpaw Studio logo mark"
-            width="118"
-            height="137"
+            alt="Winterpaw Studio"
+            width="92"
+            height="107"
           />
-          <h1>winterpaw<span class="dot-studio">.studio</span></h1>
-          <p class="hero-tagline">
-            <strong>Software that clicks.</strong> Independent desktop apps, local-first AI tools
-            &amp; indie games forged by Cid in Innsbruck.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#releases" id="cta-releases">Explore Releases</a>
-            <a
-              class="btn btn-secondary"
-              href="https://github.com/Loggableim"
-              target="_blank"
-              rel="noopener"
-              id="cta-github"
-              >GitHub</a
-            >
+          <h1>Winterpaw Studio</h1>
+          <p>Makers of Parcel Blast and CEO EMPIRE. Games that click — forged in Innsbruck.</p>
+          <a class="pill-btn pill-white" href="#games" id="cta-see-games">See Games</a>
+        </div>
+      </section>
+
+      <!-- Crisp White Editorial Game Showcase -->
+      <section class="sc-light-section" id="games">
+        <div class="container">
+          <div class="sc-section-title">
+            <div class="eyebrow">Winterpaw Lineup</div>
+            <h2>Our Games</h2>
           </div>
-          <div class="hero-meta">
-            <span>Innsbruck, Austria</span>
-            <span>&middot;</span>
-            <span>Local-First &amp; BYOK</span>
-            <span>&middot;</span>
-            <span>Independent Studio</span>
+          <div class="game-showcase-grid" id="game-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- Full-Width Feature Band 1: Games First -->
+      <section class="sc-band sc-band-navy" id="spotlight">
+        <div class="container sc-band-inner">
+          <div class="sc-band-copy">
+            <div class="band-kicker">Games First</div>
+            <h2>Games Built to Replay</h2>
+            <p>
+              Our dream is to craft tight, tactile games you keep coming back to — whether
+              it&rsquo;s a 3-minute local WLAN duel in Parcel Blast or scaling an isometric company
+              in CEO EMPIRE. Zero bloat, zero always-online nonsense.
+            </p>
+            <div class="sc-band-actions">
+              <a
+                class="pill-btn pill-white"
+                href="https://parcelblast.com"
+                target="_blank"
+                rel="noopener"
+                >Play Parcel Blast</a
+              >
+            </div>
+          </div>
+          <div class="sc-band-visual">
+            <div class="sc-band-frame">
+              <img
+                src="./assets/games/parcel-blast-match.webp"
+                alt="Parcel Blast 1v1 puzzle gameplay"
+              />
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="block" id="releases">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>Releases</h2>
-              <p>Click any title for highlights and direct links to its home page.</p>
-            </div>
-            <div class="controls-row">
-              <div class="filter-bar" role="tablist" aria-label="Filter releases">
-                <button class="filter-btn active" type="button" data-filter="all" role="tab">
-                  All
-                </button>
-                <button class="filter-btn" type="button" data-filter="apps" role="tab">
-                  Apps &amp; AI
-                </button>
-                <button class="filter-btn" type="button" data-filter="games" role="tab">
-                  Games
-                </button>
-                <button class="filter-btn" type="button" data-filter="tools" role="tab">
-                  Tools
-                </button>
-              </div>
-              <div class="search-wrap">
-                <input
-                  class="search-input"
-                  id="release-search"
-                  type="search"
-                  placeholder="Search releases..."
-                  aria-label="Search releases"
-                />
-                <span class="search-kbd" aria-hidden="true">/</span>
-              </div>
+      <!-- Full-Width Feature Band 2: About Winterpaw Studio -->
+      <section class="sc-band sc-band-pine" id="about">
+        <div class="container sc-band-inner">
+          <div class="sc-band-copy">
+            <div class="band-kicker">About Us</div>
+            <h2>Forged by Cid in Innsbruck</h2>
+            <p>
+              Winterpaw Studio is an independent game forge in the Alps. Powered by our own in-house
+              simulation tech, sharp mechanics, and direct community feedback — small team energy,
+              big polish.
+            </p>
+            <div class="sc-band-actions">
+              <a class="pill-btn pill-white" href="./brand/">Brand Kit &amp; Assets</a>
+              <a class="pill-btn pill-outline-white" href="mailto:hello@winterpaw.studio"
+                >Contact Studio</a
+              >
             </div>
           </div>
-
-          <div class="release-grid" id="release-grid" aria-live="polite"></div>
-        </div>
-      </section>
-
-      <section class="block" id="principles">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>Forged by Cid in Innsbruck</h2>
-              <p>Built with ownership, speed, and zero corporate bloat.</p>
+          <div class="sc-band-visual">
+            <div class="studio-badge-card">
+              <img src="./assets/winterpaw-mark.png" alt="Winterpaw Studio mark" />
+              <strong>winterpaw.studio</strong>
+              <span>Independent Game Studio &middot; Innsbruck, AT</span>
             </div>
-          </div>
-          <div class="principles-grid">
-            <article class="principle-card">
-              <div class="kicker">01 / Ownership</div>
-              <h3>Local-First &amp; Private</h3>
-              <p>
-                Your sessions, saves, books, and configurations stay on your machine. No forced
-                accounts, no hidden telemetry.
-              </p>
-            </article>
-            <article class="principle-card">
-              <div class="kicker">02 / Freedom</div>
-              <h3>Bring Your Own Model</h3>
-              <p>
-                Plug in local Ollama models or your own OpenAI, Gemini, or Anthropic API keys —
-                never locked into opaque cloud wrappers.
-              </p>
-            </article>
-            <article class="principle-card">
-              <div class="kicker">03 / Craft</div>
-              <h3>Focused Software</h3>
-              <p>
-                Every release ships with its own dedicated home, clear licensing, and direct support
-                straight from the developer.
-              </p>
-            </article>
           </div>
         </div>
       </section>
     </main>
 
+    <!-- Game Detail Modal -->
     <div
       class="modal-backdrop"
-      id="project-modal"
+      id="game-modal"
       role="dialog"
       aria-modal="true"
       aria-labelledby="modal-title"
     >
       <div class="modal-dialog">
-        <div class="modal-head">
-          <div class="modal-title-wrap">
-            <div class="card-icon" id="modal-icon">WP</div>
-            <div>
-              <h3 id="modal-title">Project</h3>
-              <p class="modal-subtitle" id="modal-subtitle">Platform</p>
-            </div>
-          </div>
+        <div class="modal-banner">
+          <img id="modal-image" src="" alt="" />
           <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">
             &times;
           </button>
         </div>
-        <p class="modal-desc" id="modal-desc"></p>
-        <ul class="modal-highlights" id="modal-highlights"></ul>
-        <div class="tag-row" id="modal-tags"></div>
-        <div class="modal-actions" id="modal-actions"></div>
+        <div class="modal-body">
+          <h3 id="modal-title">Game</h3>
+          <p class="modal-subtitle" id="modal-subtitle">Platform</p>
+          <p class="modal-desc" id="modal-desc"></p>
+          <ul class="modal-highlights" id="modal-highlights"></ul>
+          <div class="tag-row" id="modal-tags"></div>
+          <div class="modal-actions" id="modal-actions"></div>
+        </div>
       </div>
     </div>
 
+    <!-- Black Supercell-style Studio Footer -->
     <footer class="site-footer">
-      <div class="container footer-inner">
-        <div>&copy; 2026 winterpaw.studio &middot; Forged by Cid in Innsbruck</div>
-        <div class="footer-links">
-          <a href="./brand/">Brand Kit</a>
-          <a href="./imprint/">Imprint</a>
-          <a href="./privacy/">Privacy</a>
-          <a href="https://dominik.in" target="_blank" rel="noopener">dominik.in</a>
-          <a href="mailto:hello@winterpaw.studio">hello@winterpaw.studio</a>
+      <div class="container">
+        <div class="footer-top">
+          <a class="brand-link" href="./">
+            <img src="./assets/winterpaw-mark.png" alt="Winterpaw Studio" />
+            <span>winterpaw<span class="dot-studio">.studio</span></span>
+          </a>
+          <div class="footer-links">
+            <a href="#games">Games</a>
+            <a href="./brand/">Brand Kit</a>
+            <a href="./imprint/">Imprint</a>
+            <a href="./privacy/">Privacy Policy</a>
+            <a href="https://github.com/Loggableim" target="_blank" rel="noopener">GitHub</a>
+            <a href="mailto:hello@winterpaw.studio">hello@winterpaw.studio</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div>&copy; 2026 Winterpaw Studio &middot; Innsbruck, Austria</div>
+          <div>
+            Looking for Cid&rsquo;s non-gaming apps &amp; dev portfolio? Visit
+            <a href="https://dominik.in" target="_blank" rel="noopener">dominik.in</a>
+          </div>
         </div>
       </div>
     </footer>
