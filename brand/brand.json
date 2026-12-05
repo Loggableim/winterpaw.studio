@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "studio": "winterpaw.studio",
   "display_name": "Winterpaw Studio",
   "tagline": "Software that clicks.",
@@ -30,6 +30,21 @@
     "logo_full": "https://winterpaw.studio/logo.png",
     "mark_transparent": "https://winterpaw.studio/assets/winterpaw-mark.png",
     "favicon": "https://winterpaw.studio/favicon.png",
-    "animations": []
+    "animations": [
+      {
+        "id": "splash-intro",
+        "name": "Winterpaw Splash Intro",
+        "usage": "Desktop/web app splash screens and startup reveals",
+        "format": "image/svg+xml",
+        "url": "https://winterpaw.studio/brand/animations/winterpaw-splash.svg"
+      },
+      {
+        "id": "app-loader",
+        "name": "Winterpaw Looping Loader",
+        "usage": "Loading spinners, async states, and launcher progress indicators",
+        "format": "image/svg+xml",
+        "url": "https://winterpaw.studio/brand/animations/winterpaw-loader.svg"
+      }
+    ]
   }
 }

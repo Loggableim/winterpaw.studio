@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="winterpaw.studio animated splash logo">
+  <defs>
+    <radialGradient id="frostGlow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#4FC3F7" stop-opacity="0.28"/>
+      <stop offset="48%" stop-color="#2D7A43" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0C1015" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4FC3F7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bandanaClip">
+      <polygon points="248,144 392,144 320,232"/>
+    </clipPath>
+    <style>
+      .bg { fill: #0C1015; }
+      .mark-group {
+        transform-origin: 320px 136px;
+        animation: popIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards, floatIdle 4.5s ease-in-out 0.9s infinite;
+      }
+      .glow-circle {
+        transform-origin: 320px 140px;
+        animation: glowPulse 4.5s ease-in-out infinite;
+      }
+      .eye {
+        transform-origin: 320px 124px;
+        animation: blink 4.8s ease-in-out 1.4s infinite;
+      }
+      .glint-bar {
+        animation: sweep 3.6s ease-in-out 0.8s infinite;
+      }
+      .wordmark {
+        font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-weight: 800;
+        font-size: 40px;
+        letter-spacing: -0.03em;
+        opacity: 0;
+        animation: fadeUp 0.65s ease-out 0.45s forwards;
+      }
+      .tagline {
+        font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-weight: 500;
+        font-size: 15px;
+        letter-spacing: 0.02em;
+        fill: #93A1B2;
+        opacity: 0;
+        animation: fadeUp 0.65s ease-out 0.7s forwards;
+      }
+      @keyframes popIn {
+        0% { opacity: 0; transform: scale(0.84) translateY(14px); }
+        100% { opacity: 1; transform: scale(1) translateY(0); }
+      }
+      @keyframes floatIdle {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-5px); }
+      }
+      @keyframes glowPulse {
+        0%, 100% { opacity: 0.72; transform: scale(0.98); }
+        50% { opacity: 1; transform: scale(1.05); }
+      }
+      @keyframes blink {
+        0%, 44%, 50%, 100% { transform: scaleY(1); }
+        47% { transform: scaleY(0.08); }
+      }
+      @keyframes sweep {
+        0%, 60% { transform: translateX(-180px); opacity: 0; }
+        75% { opacity: 1; }
+        100% { transform: translateX(220px); opacity: 0; }
+      }
+      @keyframes fadeUp {
+        0% { opacity: 0; transform: translateY(10px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" width="640" height="360" rx="20"/>
+  <circle class="glow-circle" cx="320" cy="140" r="165" fill="url(#frostGlow)"/>
+
+  <g class="mark-group">
+    <!-- Ears -->
+    <polygon points="262,102 252,44 294,76" fill="#1A2129"/>
+    <polygon points="265,92 259,58 283,79" fill="#2F3842"/>
+    <polygon points="378,102 388,44 346,76" fill="#1A2129"/>
+    <polygon points="375,92 381,58 357,79" fill="#2F3842"/>
+
+    <!-- Head silhouette (left/right split) -->
+    <polygon points="248,144 256,120 248,116 262,96 290,74 320,74 320,144" fill="#1E2731"/>
+    <polygon points="392,144 384,120 392,116 378,96 350,74 320,74 320,144" fill="#151C24"/>
+
+    <!-- Green hair tuft -->
+    <path d="M286,88 C290,62 308,52 324,42 C320,56 336,52 346,60 C338,68 352,72 350,88 C338,80 330,90 326,98 C320,86 312,92 306,102 C302,88 294,88 286,88 Z" fill="#2D7A43"/>
+
+    <!-- Glacier blue eyes (blinking) -->
+    <g class="eye">
+      <path d="M276,124 C282,114 298,114 306,126 C296,133 282,132 276,124 Z" fill="#4FC3F7"/>
+      <ellipse cx="292" cy="123" rx="3" ry="6.5" fill="#121821"/>
+      <path d="M364,124 C358,114 342,114 334,126 C344,133 358,132 364,124 Z" fill="#4FC3F7"/>
+      <ellipse cx="348" cy="123" rx="3" ry="6.5" fill="#121821"/>
+    </g>
+
+    <!-- Purple bandana (two-tone geometric fold) -->
+    <polygon points="248,144 320,144 320,232" fill="#6A2C91"/>
+    <polygon points="320,144 392,144 320,232" fill="#57217A"/>
+
+    <!-- Subtle frost glint across bandana -->
+    <g clip-path="url(#bandanaClip)">
+      <rect class="glint-bar" x="280" y="136" width="56" height="110" transform="skewX(-22)" fill="url(#glint)"/>
+    </g>
+  </g>
+
+  <text class="wordmark" x="320" y="286" text-anchor="middle">
+    <tspan fill="#F0F5FA">winterpaw</tspan><tspan fill="#3EA35B">.studio</tspan>
+  </text>
+  <text class="tagline" x="320" y="314" text-anchor="middle">Software that clicks.</text>
+</svg>
