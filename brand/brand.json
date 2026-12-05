@@ -1,17 +1,30 @@
 {
+  "schema_version": "1.0.0",
   "studio": "winterpaw.studio",
+  "display_name": "Winterpaw Studio",
   "tagline": "Software that clicks.",
   "founder": "Dominik \"Cid\" Rainer",
   "location": "Innsbruck, Austria",
+  "contact_email": "hello@winterpaw.studio",
   "website": "https://winterpaw.studio",
   "github": "https://github.com/Loggableim",
+  "releases_manifest": "https://winterpaw.studio/data/releases.json",
+  "agent_prompt": "https://winterpaw.studio/brand/AGENT_PROMPT.md",
+  "tokens_css": "https://winterpaw.studio/brand/tokens.css",
   "colors": {
     "obsidian_night": "#0C1015",
+    "elevated_surface": "#121821",
     "slate_fur": "#1A2129",
     "alpine_pine": "#2D7A43",
     "alpine_pine_bright": "#3EA35B",
     "glacier_eye": "#4FC3F7",
-    "bandana_violet": "#6A2C91"
+    "bandana_violet": "#6A2C91",
+    "text_primary": "#F0F5FA",
+    "text_muted": "#93A1B2"
+  },
+  "typography": {
+    "sans": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono"
   },
   "assets": {
     "logo_full": "https://winterpaw.studio/logo.png",

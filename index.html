@@ -6,12 +6,12 @@
     <title>winterpaw.studio — Software that clicks.</title>
     <meta
       name="description"
-      content="winterpaw.studio is Cid's independent software & game forge in Innsbruck — local-first desktop apps, AI agents, streaming tools, and indie games."
+      content="Winterpaw Studio is an independent software and game studio forged by Cid in Innsbruck — local-first desktop apps, AI tools, and indie games."
     />
     <meta property="og:title" content="winterpaw.studio — Software that clicks." />
     <meta
       property="og:description"
-      content="Local-first apps, AI agents & indie games forged by Cid in Innsbruck."
+      content="Independent desktop apps, local-first AI tools & indie games forged by Cid in Innsbruck."
     />
     <meta property="og:image" content="https://winterpaw.studio/logo.png" />
     <meta property="og:url" content="https://winterpaw.studio/" />
@@ -28,7 +28,7 @@
   <body>
     <header class="site-header">
       <div class="container nav-inner">
-        <a class="brand-link" href="#top" id="nav-brand">
+        <a class="brand-link" href="./" id="nav-brand">
           <img src="./assets/winterpaw-mark.png" alt="winterpaw.studio mascot" />
           <span>winterpaw<span class="dot-studio">.studio</span></span>
         </a>
@@ -44,9 +44,9 @@
         <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
           <a href="#releases">Releases</a>
           <a href="#principles">Studio</a>
-          <a href="#brand-kit">Brand Kit</a>
-          <a href="https://pawsunited.info" target="_blank" rel="noopener">Community</a>
+          <a href="./brand/">Brand Kit</a>
           <a href="https://github.com/Loggableim" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:hello@winterpaw.studio">Contact</a>
         </nav>
       </div>
     </header>
@@ -64,8 +64,8 @@
           />
           <h1>winterpaw<span class="dot-studio">.studio</span></h1>
           <p class="hero-tagline">
-            <strong>Software that clicks.</strong> Local-first desktop apps, AI agents &amp; indie
-            games forged by Cid in Innsbruck.
+            <strong>Software that clicks.</strong> Independent desktop apps, local-first AI tools
+            &amp; indie games forged by Cid in Innsbruck.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#releases" id="cta-releases">Explore Releases</a>
@@ -83,7 +83,7 @@
             <span>&middot;</span>
             <span>Local-First &amp; BYOK</span>
             <span>&middot;</span>
-            <span>Furry-Friendly Indie Forge</span>
+            <span>Independent Studio</span>
           </div>
         </div>
       </section>
@@ -92,8 +92,8 @@
         <div class="container">
           <div class="section-head">
             <div>
-              <h2>Releases &amp; Active Projects</h2>
-              <p>Click any project for details, highlights, and direct links.</p>
+              <h2>Releases</h2>
+              <p>Click any title for highlights and direct links to its home page.</p>
             </div>
             <div class="controls-row">
               <div class="filter-bar" role="tablist" aria-label="Filter releases">
@@ -107,7 +107,7 @@
                   Games
                 </button>
                 <button class="filter-btn" type="button" data-filter="tools" role="tab">
-                  Tools &amp; OSS
+                  Tools
                 </button>
               </div>
               <div class="search-wrap">
@@ -132,7 +132,7 @@
           <div class="section-head">
             <div>
               <h2>Forged by Cid in Innsbruck</h2>
-              <p>Independent studio. Built for power users, creators, and gamers.</p>
+              <p>Built with ownership, speed, and zero corporate bloat.</p>
             </div>
           </div>
           <div class="principles-grid">
@@ -148,98 +148,18 @@
               <div class="kicker">02 / Freedom</div>
               <h3>Bring Your Own Model</h3>
               <p>
-                Plug in Ollama locally or your own OpenAI, Gemini, or Anthropic API keys — never
-                trapped in opaque subscription wrappers.
+                Plug in local Ollama models or your own OpenAI, Gemini, or Anthropic API keys —
+                never locked into opaque cloud wrappers.
               </p>
             </article>
             <article class="principle-card">
               <div class="kicker">03 / Craft</div>
-              <h3>Built to Ship &amp; Play</h3>
+              <h3>Focused Software</h3>
               <p>
-                From Electron &amp; Python desktop engines to Flutter mobile apps and multiplayer
-                game communities like PAWS UNITED.
+                Every release ships with its own dedicated home, clear licensing, and direct support
+                straight from the developer.
               </p>
             </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="block" id="brand-kit">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>Brand Kit &amp; Agent Assets</h2>
-              <p>Official logo mark, motion presets, and JSON spec for AI agents &amp; apps.</p>
-            </div>
-          </div>
-          <div class="brand-panel">
-            <div>
-              <div class="motion-stage" id="motion-stage">
-                <img
-                  id="motion-mark"
-                  class="anim-float"
-                  src="./assets/winterpaw-mark.png"
-                  alt="Winterpaw animated preview"
-                />
-              </div>
-              <div class="motion-controls" aria-label="Logo animation preview presets">
-                <button class="motion-btn active" type="button" data-anim="anim-float">
-                  Float
-                </button>
-                <button class="motion-btn" type="button" data-anim="anim-pulse">Frost Pulse</button>
-                <button class="motion-btn" type="button" data-anim="anim-click">Click Pop</button>
-                <button class="motion-btn" type="button" id="stage-bg-toggle">Light BG</button>
-              </div>
-            </div>
-            <div>
-              <h3>Studio Palette</h3>
-              <p>Click any swatch to copy the hex token. Agents can pull all assets via JSON.</p>
-              <div class="swatch-grid">
-                <button class="swatch-btn" type="button" data-copy="#0C1015">
-                  <span class="swatch-dot" style="background: #0c1015"></span>
-                  <span class="swatch-meta">
-                    <span class="swatch-hex">#0C1015</span>
-                    <span class="swatch-name">Obsidian Night</span>
-                  </span>
-                </button>
-                <button class="swatch-btn" type="button" data-copy="#2D7A43">
-                  <span class="swatch-dot" style="background: #2d7a43"></span>
-                  <span class="swatch-meta">
-                    <span class="swatch-hex">#2D7A43</span>
-                    <span class="swatch-name">Alpine Pine</span>
-                  </span>
-                </button>
-                <button class="swatch-btn" type="button" data-copy="#4FC3F7">
-                  <span class="swatch-dot" style="background: #4fc3f7"></span>
-                  <span class="swatch-meta">
-                    <span class="swatch-hex">#4FC3F7</span>
-                    <span class="swatch-name">Glacier Eye</span>
-                  </span>
-                </button>
-                <button class="swatch-btn" type="button" data-copy="#6A2C91">
-                  <span class="swatch-dot" style="background: #6a2c91"></span>
-                  <span class="swatch-meta">
-                    <span class="swatch-hex">#6A2C91</span>
-                    <span class="swatch-name">Bandana Violet</span>
-                  </span>
-                </button>
-              </div>
-              <div class="brand-code">
-                <span>
-                  <a href="./brand/brand.json" target="_blank" rel="noopener"
-                    >https://winterpaw.studio/brand/brand.json</a
-                  >
-                </span>
-                <button
-                  class="motion-btn"
-                  type="button"
-                  id="copy-manifest-btn"
-                  data-copy="https://winterpaw.studio/brand/brand.json"
-                >
-                  Copy URL
-                </button>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -274,14 +194,13 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <div>
-          &copy; 2026 winterpaw.studio &middot; Dominik &ldquo;Cid&rdquo; Rainer &middot; Innsbruck
-        </div>
+        <div>&copy; 2026 winterpaw.studio &middot; Forged by Cid in Innsbruck</div>
         <div class="footer-links">
+          <a href="./brand/">Brand Kit</a>
+          <a href="./imprint/">Imprint</a>
+          <a href="./privacy/">Privacy</a>
           <a href="https://dominik.in" target="_blank" rel="noopener">dominik.in</a>
-          <a href="https://pawsunited.info" target="_blank" rel="noopener">PAWS UNITED</a>
-          <a href="https://github.com/Loggableim" target="_blank" rel="noopener">GitHub</a>
-          <a href="mailto:rainer@dominik.in">rainer@dominik.in</a>
+          <a href="mailto:hello@winterpaw.studio">hello@winterpaw.studio</a>
         </div>
       </div>
     </footer>

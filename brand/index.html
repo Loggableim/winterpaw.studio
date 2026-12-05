@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brand Kit &amp; Agent Hub — winterpaw.studio</title>
+    <meta
+      name="description"
+      content="Official Winterpaw Studio brand kit, logo assets, CSS design tokens, and machine-readable JSON manifest for apps and AI coding agents."
+    />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand-link" href="../">
+          <img src="../assets/winterpaw-mark.png" alt="winterpaw.studio mascot" />
+          <span>winterpaw<span class="dot-studio">.studio</span></span>
+        </a>
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          Menu
+        </button>
+        <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+          <a href="../#releases">Releases</a>
+          <a href="../#principles">Studio</a>
+          <a href="./" class="active">Brand Kit</a>
+          <a href="https://github.com/Loggableim" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:hello@winterpaw.studio">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="subpage-hero">
+        <div class="container">
+          <div class="kicker">Brand Kit &amp; Agent Hub</div>
+          <h1>Official Assets &amp; Tokens</h1>
+          <p>
+            Single source of truth for apps, launchers, splash screens, and AI coding agents
+            shipping under <strong>winterpaw.studio</strong>.
+          </p>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="container">
+          <div class="brand-panel">
+            <div>
+              <h2>Mascot &amp; Motion Preview</h2>
+              <p>
+                Preview the transparent studio mark on dark and light backgrounds. Custom logo
+                animations will be published here and indexed in <code>brand.json</code>.
+              </p>
+              <div class="motion-stage" id="motion-stage">
+                <img
+                  id="motion-mark"
+                  class="anim-float"
+                  src="../assets/winterpaw-mark.png"
+                  alt="Winterpaw Studio transparent mark"
+                />
+              </div>
+              <div class="motion-controls" aria-label="Logo motion presets">
+                <button class="motion-btn active" type="button" data-anim="anim-float">
+                  Float
+                </button>
+                <button class="motion-btn" type="button" data-anim="anim-pulse">Frost Pulse</button>
+                <button class="motion-btn" type="button" data-anim="anim-click">Click Pop</button>
+                <button class="motion-btn" type="button" id="stage-bg-toggle">Light BG</button>
+              </div>
+            </div>
+
+            <div>
+              <h2>Studio Palette</h2>
+              <p>Click any swatch to copy its hex value.</p>
+              <div class="swatch-grid">
+                <button class="swatch-btn" type="button" data-copy="#0C1015">
+                  <span class="swatch-dot" style="background: #0c1015"></span>
+                  <span class="swatch-meta">
+                    <span class="swatch-hex">#0C1015</span>
+                    <span class="swatch-name">Obsidian Night</span>
+                  </span>
+                </button>
+                <button class="swatch-btn" type="button" data-copy="#2D7A43">
+                  <span class="swatch-dot" style="background: #2d7a43"></span>
+                  <span class="swatch-meta">
+                    <span class="swatch-hex">#2D7A43</span>
+                    <span class="swatch-name">Alpine Pine</span>
+                  </span>
+                </button>
+                <button class="swatch-btn" type="button" data-copy="#4FC3F7">
+                  <span class="swatch-dot" style="background: #4fc3f7"></span>
+                  <span class="swatch-meta">
+                    <span class="swatch-hex">#4FC3F7</span>
+                    <span class="swatch-name">Glacier Eye</span>
+                  </span>
+                </button>
+                <button class="swatch-btn" type="button" data-copy="#6A2C91">
+                  <span class="swatch-dot" style="background: #6a2c91"></span>
+                  <span class="swatch-meta">
+                    <span class="swatch-hex">#6A2C91</span>
+                    <span class="swatch-name">Bandana Violet</span>
+                  </span>
+                </button>
+              </div>
+
+              <h3>Quick Prompt for AI Coding Agents</h3>
+              <div class="code-block">
+                Follow the Winterpaw Studio brand spec at
+                https://winterpaw.studio/brand/AGENT_PROMPT.md and pull asset URLs / tokens from
+                https://winterpaw.studio/brand/brand.json.
+              </div>
+              <div class="motion-controls">
+                <button
+                  class="motion-btn"
+                  type="button"
+                  data-copy="Follow the Winterpaw Studio brand spec at https://winterpaw.studio/brand/AGENT_PROMPT.md and pull asset URLs / tokens from https://winterpaw.studio/brand/brand.json."
+                >
+                  Copy Agent Prompt
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-head" style="margin-top: 32px">
+            <div>
+              <h2>Direct Files &amp; Endpoints</h2>
+              <p>Stable URLs safe to reference in docs, scripts, and app builds.</p>
+            </div>
+          </div>
+
+          <div class="asset-list">
+            <div class="asset-item">
+              <div>
+                <strong>Brand Manifest (JSON)</strong>
+                <span>/brand/brand.json</span>
+              </div>
+              <a class="motion-btn" href="./brand.json" target="_blank" rel="noopener">Open</a>
+            </div>
+            <div class="asset-item">
+              <div>
+                <strong>Agent Brand Spec (Markdown)</strong>
+                <span>/brand/AGENT_PROMPT.md</span>
+              </div>
+              <a class="motion-btn" href="./AGENT_PROMPT.md" target="_blank" rel="noopener">Open</a>
+            </div>
+            <div class="asset-item">
+              <div>
+                <strong>CSS Design Tokens</strong>
+                <span>/brand/tokens.css</span>
+              </div>
+              <a class="motion-btn" href="./tokens.css" target="_blank" rel="noopener">Open</a>
+            </div>
+            <div class="asset-item">
+              <div>
+                <strong>Releases Manifest (JSON)</strong>
+                <span>/data/releases.json</span>
+              </div>
+              <a class="motion-btn" href="../data/releases.json" target="_blank" rel="noopener"
+                >Open</a
+              >
+            </div>
+            <div class="asset-item">
+              <div>
+                <strong>Transparent Mascot Mark</strong>
+                <span>/assets/winterpaw-mark.png</span>
+              </div>
+              <a
+                class="motion-btn"
+                href="../assets/winterpaw-mark.png"
+                target="_blank"
+                rel="noopener"
+                >Download</a
+              >
+            </div>
+            <div class="asset-item">
+              <div>
+                <strong>Full Studio Logo</strong>
+                <span>/logo.png</span>
+              </div>
+              <a class="motion-btn" href="../logo.png" target="_blank" rel="noopener">Download</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>&copy; 2026 winterpaw.studio &middot; Forged by Cid in Innsbruck</div>
+        <div class="footer-links">
+          <a href="../">Home</a>
+          <a href="../imprint/">Imprint</a>
+          <a href="../privacy/">Privacy</a>
+          <a href="mailto:hello@winterpaw.studio">hello@winterpaw.studio</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../app.js"></script>
+  </body>
+</html>
