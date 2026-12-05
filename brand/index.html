@@ -3,16 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Brand Kit &amp; Agent Hub — winterpaw.studio</title>
+    <title>Brand &amp; Press Kit — winterpaw.studio</title>
     <meta
       name="description"
-      content="Official Winterpaw Studio brand kit, logo assets, CSS design tokens, and machine-readable JSON manifest for apps and AI coding agents."
+      content="Official Winterpaw Studio brand & press kit: logos, high-res game key art, SVG animations, CSS tokens, and JSON manifest for creators and AI agents."
     />
     <link rel="icon" type="image/png" href="../favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="../styles.css" />
@@ -20,37 +20,41 @@
   <body>
     <header class="site-header">
       <div class="container nav-inner">
-        <a class="brand-link" href="../">
-          <img src="../assets/winterpaw-mark.png" alt="winterpaw.studio mascot" />
-          <span>winterpaw<span class="dot-studio">.studio</span></span>
-        </a>
-        <button
-          class="nav-toggle"
-          id="nav-toggle"
-          type="button"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-        >
-          Menu
-        </button>
-        <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
-          <a href="../#releases">Releases</a>
-          <a href="../#principles">Studio</a>
-          <a href="./" class="active">Brand Kit</a>
-          <a href="https://github.com/Loggableim" target="_blank" rel="noopener">GitHub</a>
-          <a href="mailto:hello@winterpaw.studio">Contact</a>
-        </nav>
+        <div class="nav-left">
+          <a class="brand-link" href="../">
+            <img src="../assets/winterpaw-mark.png" alt="Winterpaw Studio mascot" />
+            <span>winterpaw<span class="dot-studio">.studio</span></span>
+          </a>
+          <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+            <a href="../#games">Games</a>
+            <a href="../#news">News</a>
+            <a href="../#about">About Us</a>
+            <a href="./" class="active">Brand &amp; Press Kit</a>
+          </nav>
+        </div>
+        <div class="nav-right">
+          <a class="nav-cta" href="mailto:hello@winterpaw.studio">Press Contact</a>
+          <button
+            class="nav-toggle"
+            id="nav-toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+          >
+            Menu
+          </button>
+        </div>
       </div>
     </header>
 
     <main>
       <section class="subpage-hero">
         <div class="container">
-          <div class="kicker">Brand Kit &amp; Agent Hub</div>
-          <h1>Official Assets &amp; Tokens</h1>
+          <div class="kicker">Brand, Press &amp; Agent Hub</div>
+          <h1>Brand &amp; Press Kit</h1>
           <p>
-            Single source of truth for apps, launchers, splash screens, and AI coding agents
-            shipping under <strong>winterpaw.studio</strong>.
+            Single source of truth for press, content creators, launchers, and AI agents building
+            under <strong>winterpaw.studio</strong>.
           </p>
         </div>
       </section>
@@ -61,8 +65,8 @@
             <div>
               <h2>Mascot &amp; Motion Preview</h2>
               <p>
-                Preview the transparent studio mark on dark and light backgrounds. Custom logo
-                animations will be published here and indexed in <code>brand.json</code>.
+                Transparent studio mark verified on dark and light backgrounds. All animations and
+                key arts are indexed in <code>brand.json</code>.
               </p>
               <div class="motion-stage" id="motion-stage">
                 <img
@@ -84,12 +88,12 @@
 
             <div>
               <h2>Studio Palette</h2>
-              <p>Click any swatch to copy its hex value.</p>
+              <p>Click any swatch to copy the hex color token.</p>
               <div class="swatch-grid">
-                <button class="swatch-btn" type="button" data-copy="#0C1015">
-                  <span class="swatch-dot" style="background: #0c1015"></span>
+                <button class="swatch-btn" type="button" data-copy="#0B0F14">
+                  <span class="swatch-dot" style="background: #0b0f14"></span>
                   <span class="swatch-meta">
-                    <span class="swatch-hex">#0C1015</span>
+                    <span class="swatch-hex">#0B0F14</span>
                     <span class="swatch-name">Obsidian Night</span>
                   </span>
                 </button>
@@ -136,8 +140,58 @@
 
           <div class="section-head" style="margin-top: 32px">
             <div>
+              <h2>High-Res Game Key Art (Press Ready)</h2>
+              <p>Approved editorial artwork for coverage, thumbnails, and store features.</p>
+            </div>
+          </div>
+
+          <div class="press-art-grid">
+            <div class="press-art-card">
+              <img src="../assets/games/parcel-blast/duell.webp" alt="Parcel Blast Key Art" loading="lazy" />
+              <div class="press-art-meta">
+                <div>
+                  <strong>Parcel Blast — Duel Arena</strong>
+                  <span>/assets/games/parcel-blast/duell.webp</span>
+                </div>
+                <a class="motion-btn" href="../assets/games/parcel-blast/duell.webp" target="_blank" rel="noopener">Open</a>
+              </div>
+            </div>
+            <div class="press-art-card">
+              <img src="../assets/games/ceo-empire/hero.webp" alt="CEO EMPIRE HQ Key Art" loading="lazy" />
+              <div class="press-art-meta">
+                <div>
+                  <strong>CEO EMPIRE — Isometric HQ</strong>
+                  <span>/assets/games/ceo-empire/hero.webp</span>
+                </div>
+                <a class="motion-btn" href="../assets/games/ceo-empire/hero.webp" target="_blank" rel="noopener">Open</a>
+              </div>
+            </div>
+            <div class="press-art-card">
+              <img src="../assets/games/ceo-empire/floor.webp" alt="CEO EMPIRE Command Floor" loading="lazy" />
+              <div class="press-art-meta">
+                <div>
+                  <strong>CEO EMPIRE — Command Floor</strong>
+                  <span>/assets/games/ceo-empire/floor.webp</span>
+                </div>
+                <a class="motion-btn" href="../assets/games/ceo-empire/floor.webp" target="_blank" rel="noopener">Open</a>
+              </div>
+            </div>
+            <div class="press-art-card">
+              <img src="../assets/games/project-frost/hero.webp" alt="Project Frost Teaser Art" loading="lazy" />
+              <div class="press-art-meta">
+                <div>
+                  <strong>Project Frost — Concept Teaser</strong>
+                  <span>/assets/games/project-frost/hero.webp</span>
+                </div>
+                <a class="motion-btn" href="../assets/games/project-frost/hero.webp" target="_blank" rel="noopener">Open</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-head" style="margin-top: 32px">
+            <div>
               <h2>Ready-to-Use SVG Animations</h2>
-              <p>Lightweight, zero-dependency animated SVGs for Electron, Web, and Flutter splash screens &amp; loaders.</p>
+              <p>Lightweight, zero-dependency animated SVGs for game splash screens &amp; launchers.</p>
             </div>
           </div>
 
@@ -154,7 +208,7 @@
             </div>
             <div>
               <h3>Looping App Loader (<code>winterpaw-loader.svg</code>)</h3>
-              <p>Compact looping spinner with breathing mascot &amp; blink cycle for launchers and loading states.</p>
+              <p>Compact looping spinner with breathing mascot &amp; blink cycle for launchers.</p>
               <div class="motion-stage" style="min-height: 210px">
                 <object
                   type="image/svg+xml"
@@ -168,26 +222,12 @@
 
           <div class="section-head" style="margin-top: 32px">
             <div>
-              <h2>Direct Files &amp; Endpoints</h2>
-              <p>Stable URLs safe to reference in docs, scripts, and app builds.</p>
+              <h2>Direct Files &amp; Machine-Readable Endpoints</h2>
+              <p>Stable URLs safe to reference in docs, scripts, and game builds.</p>
             </div>
           </div>
 
           <div class="asset-list">
-            <div class="asset-item">
-              <div>
-                <strong>Splash Intro Animation (SVG)</strong>
-                <span>/brand/animations/winterpaw-splash.svg</span>
-              </div>
-              <a class="motion-btn" href="./animations/winterpaw-splash.svg" target="_blank" rel="noopener">Open</a>
-            </div>
-            <div class="asset-item">
-              <div>
-                <strong>App Loader Animation (SVG)</strong>
-                <span>/brand/animations/winterpaw-loader.svg</span>
-              </div>
-              <a class="motion-btn" href="./animations/winterpaw-loader.svg" target="_blank" rel="noopener">Open</a>
-            </div>
             <div class="asset-item">
               <div>
                 <strong>Brand Manifest (JSON)</strong>
@@ -211,25 +251,24 @@
             </div>
             <div class="asset-item">
               <div>
-                <strong>Releases Manifest (JSON)</strong>
+                <strong>Games Manifest (JSON)</strong>
                 <span>/data/releases.json</span>
               </div>
-              <a class="motion-btn" href="../data/releases.json" target="_blank" rel="noopener"
-                >Open</a
-              >
+              <a class="motion-btn" href="../data/releases.json" target="_blank" rel="noopener">Open</a>
+            </div>
+            <div class="asset-item">
+              <div>
+                <strong>News Feed (JSON)</strong>
+                <span>/data/news.json</span>
+              </div>
+              <a class="motion-btn" href="../data/news.json" target="_blank" rel="noopener">Open</a>
             </div>
             <div class="asset-item">
               <div>
                 <strong>Transparent Mascot Mark</strong>
                 <span>/assets/winterpaw-mark.png</span>
               </div>
-              <a
-                class="motion-btn"
-                href="../assets/winterpaw-mark.png"
-                target="_blank"
-                rel="noopener"
-                >Download</a
-              >
+              <a class="motion-btn" href="../assets/winterpaw-mark.png" target="_blank" rel="noopener">Download</a>
             </div>
             <div class="asset-item">
               <div>
@@ -238,19 +277,35 @@
               </div>
               <a class="motion-btn" href="../logo.png" target="_blank" rel="noopener">Download</a>
             </div>
+            <div class="asset-item">
+              <div>
+                <strong>Parcel Blast Logo</strong>
+                <span>/assets/games/parcel-blast/logo.webp</span>
+              </div>
+              <a class="motion-btn" href="../assets/games/parcel-blast/logo.webp" target="_blank" rel="noopener">Download</a>
+            </div>
           </div>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-inner">
-        <div>&copy; 2026 winterpaw.studio &middot; Forged by Cid in Innsbruck</div>
-        <div class="footer-links">
-          <a href="../">Home</a>
-          <a href="../imprint/">Imprint</a>
-          <a href="../privacy/">Privacy</a>
-          <a href="mailto:hello@winterpaw.studio">hello@winterpaw.studio</a>
+      <div class="container">
+        <div class="footer-mid" style="padding-top: 0">
+          <a class="brand-link" href="../">
+            <img src="../assets/winterpaw-mark.png" alt="Winterpaw Studio" />
+            <span>winterpaw<span class="dot-studio">.studio</span></span>
+          </a>
+          <div class="footer-links">
+            <a href="../">Home</a>
+            <a href="../imprint/">Imprint</a>
+            <a href="../privacy/">Privacy Policy</a>
+            <a href="mailto:hello@winterpaw.studio">hello@winterpaw.studio</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div>&copy; 2026 Winterpaw Studio &middot; Innsbruck, Austria</div>
+          <div>Press &amp; creator inquiries: <a href="mailto:hello@winterpaw.studio">hello@winterpaw.studio</a></div>
         </div>
       </div>
     </footer>

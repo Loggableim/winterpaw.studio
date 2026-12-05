@@ -2,37 +2,90 @@
   {
     "id": "parcel-blast",
     "name": "Parcel Blast",
+    "logo": "./assets/games/parcel-blast/logo.webp",
     "genre": "1v1 Arcade Puzzle",
-    "status": "Live Now",
-    "platform": "Windows · Solo & Local WLAN",
-    "image": "./assets/games/parcel-blast-hero.webp",
-    "gallery": "./assets/games/parcel-blast-match.webp",
-    "summary": "Rotate falling parcel pairs, trigger explosive color chains, and rattle your rival's stack. Play solo against Sprinter or go head-to-head on local WLAN.",
+    "status": "Live Prototype",
+    "statusType": "live",
+    "platform": "Windows & Android · Solo & Local WLAN",
+    "heroImage": "./assets/games/parcel-blast/duell.webp",
+    "cardImage": "./assets/games/parcel-blast/duell.webp",
+    "tagline": "Rotate falling parcel pairs, trigger color chains, and bury your rival's stack in local 1v1 WLAN duels.",
+    "summary": "Rotate falling parcel pairs, trigger explosive color chains, and rattle your rival's stack. Play solo against Sprinter or go head-to-head in the same WLAN.",
     "highlights": [
-      "Fast-paced falling-parcel color chains with crisp tactile feedback",
-      "Solo mode against Sprinter AI or local 1v1 WLAN multiplayer",
-      "Built for instant rounds — zero microtransactions, zero always-online DRM"
+      "Snap-tight falling-parcel color chains with escalating Spill attacks",
+      "Unlock chaotic special parcels on 3+ chains: Glitterbombe & Schüttelkiste",
+      "Play solo against Sprinter AI, chase the live leaderboard, or duel locally over WLAN"
     ],
-    "tags": ["1v1 Puzzle", "Local WLAN", "Windows"],
-    "links": [
-      { "label": "Play at parcelblast.com", "url": "https://parcelblast.com", "primary": true }
-    ]
+    "stores": [
+      { "store": "microsoft", "label": "Microsoft Store", "sub": "Windows Prototype Live", "url": "https://parcelblast.com/en/" },
+      { "store": "google-play", "label": "Google Play", "sub": "Android APK Prototype", "url": "https://parcelblast.com/en/" },
+      { "store": "steam", "label": "Steam", "sub": "Coming Soon", "url": null }
+    ],
+    "primaryCta": { "label": "Visit parcelblast.com", "url": "https://parcelblast.com/en/" },
+    "secondaryCta": { "label": "Live Leaderboard", "url": "https://parcelblast.com/leaderboard/?lang=en" },
+    "screenshots": [
+      { "src": "./assets/games/parcel-blast/duell.webp", "caption": "Parcel Blast — Key Art Duel Arena" },
+      { "src": "./assets/games/parcel-blast/match.webp", "caption": "1v1 Match View — Chains, Preview & Incoming Spill" },
+      { "src": "./assets/games/parcel-blast/glitterbombe.webp", "caption": "Special Parcel: Glitterbombe — Blinds the rival board" },
+      { "src": "./assets/games/parcel-blast/schuettelkiste.webp", "caption": "Special Parcel: Schüttelkiste — Scrambles the rival stack" }
+    ],
+    "tags": ["1v1 Puzzle", "Local WLAN", "Windows", "Android"]
   },
   {
     "id": "ceo-empire",
     "name": "CEO EMPIRE",
+    "logo": null,
     "genre": "Isometric Company Simulation",
     "status": "Coming Soon",
-    "platform": "Windows / Desktop · In Development",
-    "image": "./assets/games/ceo-empire-hero.webp",
-    "gallery": "./assets/games/ceo-empire-hero.webp",
-    "summary": "Build, scale, and automate your own isometric company headquarters from a tiny garage team to a bustling multi-floor powerhouse.",
+    "statusType": "soon",
+    "platform": "PC / Desktop · Active Development",
+    "heroImage": "./assets/games/ceo-empire/hero.webp",
+    "cardImage": "./assets/games/ceo-empire/hero.webp",
+    "tagline": "Design, staff, and automate a living isometric headquarters from garage team to alpine tech powerhouse.",
+    "summary": "Build, scale, and automate your own isometric company headquarters — manage dev teams, glowing server rooms, rooftop lounges, and delivery drones.",
     "highlights": [
-      "Deep isometric office layout, teams, server rooms, and operations management",
-      "Powered by our custom deterministic simulation engine for rock-solid speed & saves",
-      "Currently in active development at Winterpaw Studio"
+      "Cutaway isometric HQ builder with offices, server racks, boardrooms & drone logistics",
+      "Deterministic in-house simulation kernel for instant speed controls and rock-solid saves",
+      "Built for deep management loops without predatory timers or microtransactions"
     ],
-    "tags": ["Simulation", "Isometric", "Coming Soon"],
-    "links": []
+    "stores": [
+      { "store": "steam", "label": "Steam", "sub": "Coming Soon", "url": null },
+      { "store": "microsoft", "label": "Microsoft Store", "sub": "Coming Soon", "url": null }
+    ],
+    "primaryCta": { "label": "Join Playtest List", "url": "mailto:hello@winterpaw.studio?subject=CEO%20EMPIRE%20Playtest%20Request" },
+    "secondaryCta": null,
+    "screenshots": [
+      { "src": "./assets/games/ceo-empire/hero.webp", "caption": "CEO EMPIRE — Isometric Headquarters Diorama" },
+      { "src": "./assets/games/ceo-empire/floor.webp", "caption": "Golden Hour Command Floor — Dev Teams, Server Room & Drones" }
+    ],
+    "tags": ["Simulation", "Isometric", "Tycoon", "Coming Soon"]
+  },
+  {
+    "id": "project-frost",
+    "name": "Project Frost",
+    "logo": null,
+    "genre": "Unannounced Title",
+    "status": "In the Forge",
+    "statusType": "secret",
+    "platform": "PC · Early Prototyping",
+    "heroImage": "./assets/games/project-frost/hero.webp",
+    "cardImage": "./assets/games/project-frost/hero.webp",
+    "tagline": "Something cold is heating up inside the Winterpaw forge. Stay close for our next reveal.",
+    "summary": "An unannounced Winterpaw Studio title currently in early prototyping in Innsbruck. Built around crisp gameplay loops and unmistakable alpine atmosphere.",
+    "highlights": [
+      "Early prototype currently being forged internally at Winterpaw Studio",
+      "Designed from day one around tactile controls, replayability, and zero fluff",
+      "Join the studio playtest list to be the first to see gameplay when the doors open"
+    ],
+    "stores": [
+      { "store": "steam", "label": "Steam", "sub": "TBA", "url": null },
+      { "store": "microsoft", "label": "Microsoft Store", "sub": "TBA", "url": null }
+    ],
+    "primaryCta": { "label": "Become a Playtester", "url": "mailto:hello@winterpaw.studio?subject=Winterpaw%20Studio%20Playtest%20Insider" },
+    "secondaryCta": null,
+    "screenshots": [
+      { "src": "./assets/games/project-frost/hero.webp", "caption": "Project Frost — Concept Teaser Key Art" }
+    ],
+    "tags": ["Unannounced", "In the Forge", "Playtests Soon"]
   }
 ]

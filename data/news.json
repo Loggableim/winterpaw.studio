@@ -1,0 +1,44 @@
+[
+  {
+    "id": "welcome-winterpaw",
+    "category": "Studio",
+    "date": "December 5, 2026",
+    "title": "Welcome to Winterpaw Studio",
+    "excerpt": "Introducing our dedicated independent game forge in Innsbruck — built around tight mechanics, replayability, and zero bloat.",
+    "image": "./assets/hero-games.webp",
+    "body": [
+      "Today we are officially opening the doors to winterpaw.studio — a dedicated home for every game forged by Cid in Innsbruck.",
+      "Over the last years we built tools, engines, and experiments across desktop and mobile. Winterpaw Studio brings our player-facing games under one focused label so every title gets the polish, clarity, and identity it deserves.",
+      "Our philosophy is simple: Games First. Snappy controls, clean offline and local-multiplayer experiences, zero predatory timers, and direct contact with the people building the game."
+    ],
+    "cta": { "label": "Explore Brand & Press Kit", "url": "./brand/" }
+  },
+  {
+    "id": "parcel-blast-prototype",
+    "category": "Parcel Blast",
+    "date": "December 3, 2026",
+    "title": "Parcel Blast Prototype Live on Windows & Android",
+    "excerpt": "Stack colorful falling parcels, chain 3+ combos to drop Glitterbombe & Schüttelkiste specials, and duel locally on WLAN.",
+    "image": "./assets/games/parcel-blast/match.webp",
+    "body": [
+      "The playable prototype of Parcel Blast is out now for Windows and Android via parcelblast.com — letting you test our fast-paced 1v1 puzzle loop solo against Sprinter AI or head-to-head with a friend on the same local WLAN.",
+      "Every match rewards bold setups: align four matching parcels to clear them, cascade falling blocks into multi-step chains, and send heavy Spill blocks straight onto your opponent's board.",
+      "Hit a 3+ chain and your next pair drops a special parcel — blind your rival with the Glitterbombe or scramble their entire stack with the Schüttelkiste. Try it now and post your best run on the live leaderboard!"
+    ],
+    "cta": { "label": "Play at parcelblast.com", "url": "https://parcelblast.com/en/" }
+  },
+  {
+    "id": "ceo-empire-first-look",
+    "category": "CEO EMPIRE",
+    "date": "December 4, 2026",
+    "title": "First Look: Scaling Your HQ in CEO EMPIRE",
+    "excerpt": "A sneak peek at our upcoming isometric company simulation — glowing server floors, bustling dev desks, and alpine views.",
+    "image": "./assets/games/ceo-empire/floor.webp",
+    "body": [
+      "CEO EMPIRE is our upcoming isometric company simulation built from the ground up on our deterministic in-house simulation kernel.",
+      "Start with a scrappy crew and grow floor by floor: lay out engineering bays, wire up green-lit server rooms, build glass boardrooms, keep morale high at the espresso bar, and coordinate rooftop delivery drones.",
+      "We are preparing closed early playtests ahead of our PC store debut on Steam and the Microsoft Store. Drop us a line at hello@winterpaw.studio if you want a seat in the first test wave."
+    ],
+    "cta": { "label": "Join Playtest List", "url": "mailto:hello@winterpaw.studio?subject=CEO%20EMPIRE%20Playtest%20Request" }
+  }
+]

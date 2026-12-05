@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="../styles.css" />
@@ -20,10 +20,19 @@
   <body>
     <header class="site-header">
       <div class="container nav-inner">
-        <a class="brand-link" href="../">
-          <img src="../assets/winterpaw-mark.png" alt="winterpaw.studio mascot" />
-          <span>winterpaw<span class="dot-studio">.studio</span></span>
-        </a>
+        <div class="nav-left">
+          <a class="brand-link" href="../">
+            <img src="../assets/winterpaw-mark.png" alt="Winterpaw Studio mascot" />
+            <span>winterpaw<span class="dot-studio">.studio</span></span>
+          </a>
+          <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+            <a href="../#games">Games</a>
+            <a href="../#news">News</a>
+            <a href="../brand/">Brand &amp; Press Kit</a>
+            <a href="./" class="active">Imprint</a>
+            <a href="../privacy/">Privacy</a>
+          </nav>
+        </div>
         <button
           class="nav-toggle"
           id="nav-toggle"
@@ -33,12 +42,6 @@
         >
           Menu
         </button>
-        <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
-          <a href="../#releases">Releases</a>
-          <a href="../brand/">Brand Kit</a>
-          <a href="./" class="active">Imprint</a>
-          <a href="../privacy/">Privacy</a>
-        </nav>
       </div>
     </header>
 

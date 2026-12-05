@@ -6,7 +6,7 @@
     <title>Winterpaw Studio — Makers of Parcel Blast &amp; CEO EMPIRE</title>
     <meta
       name="description"
-      content="Winterpaw Studio is an independent game studio forged by Cid in Innsbruck — makers of Parcel Blast and CEO EMPIRE."
+      content="Winterpaw Studio is an independent game studio forged by Cid in Innsbruck — makers of Parcel Blast, CEO EMPIRE, and Project Frost."
     />
     <meta property="og:title" content="Winterpaw Studio — Games that click." />
     <meta
@@ -20,7 +20,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css" />
@@ -35,103 +35,167 @@
           </a>
           <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
             <a href="#games">Games</a>
+            <a href="#news">News</a>
             <a href="#spotlight">Spotlight</a>
             <a href="#about">About Us</a>
-            <a href="./brand/">Brand Kit</a>
-            <a href="mailto:hello@winterpaw.studio">Support</a>
+            <a href="./brand/">Brand &amp; Press Kit</a>
           </nav>
         </div>
-        <button
-          class="nav-toggle"
-          id="nav-toggle"
-          type="button"
-          aria-label="Toggle navigation"
-          aria-expanded="false"
-        >
-          Menu
-        </button>
+        <div class="nav-right">
+          <a
+            class="nav-cta"
+            href="mailto:hello@winterpaw.studio?subject=Winterpaw%20Studio%20Playtest%20List"
+            >Join Playtests</a
+          >
+          <button
+            class="nav-toggle"
+            id="nav-toggle"
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+          >
+            Menu
+          </button>
+        </div>
       </div>
     </header>
 
     <main id="top">
-      <!-- Full-Bleed Supercell-style Hero -->
-      <section class="sc-hero">
-        <div class="sc-hero-content">
-          <img
-            class="sc-hero-mark"
-            src="./assets/winterpaw-mark.png"
-            alt="Winterpaw Studio"
-            width="92"
-            height="107"
-          />
-          <h1>Winterpaw Studio</h1>
-          <p>Makers of Parcel Blast and CEO EMPIRE. Games that click — forged in Innsbruck.</p>
-          <a class="pill-btn pill-white" href="#games" id="cta-see-games">See Games</a>
+      <!-- FULLSCREEN CINEMATIC GAME SWITCHER HERO -->
+      <section class="switcher-hero" id="hero-switcher" aria-label="Featured Winterpaw Games">
+        <div class="switcher-bg-stack" id="switcher-bg-stack" aria-hidden="true"></div>
+        <div class="switcher-scrim" aria-hidden="true"></div>
+        <div class="container switcher-foreground">
+          <div class="switcher-copy" id="switcher-copy" aria-live="polite">
+            <!-- Populated dynamically from data/releases.json -->
+          </div>
+
+          <div class="switcher-dock-bar">
+            <div class="switcher-dock" id="switcher-dock" role="tablist" aria-label="Select game">
+              <!-- Populated dynamically from data/releases.json -->
+            </div>
+            <div class="switcher-arrows" aria-label="Slide controls">
+              <button class="arrow-btn" id="hero-prev" type="button" aria-label="Previous game">
+                &#8592;
+              </button>
+              <button class="arrow-btn" id="hero-next" type="button" aria-label="Next game">
+                &#8594;
+              </button>
+            </div>
+          </div>
         </div>
       </section>
 
-      <!-- Crisp White Editorial Game Showcase -->
-      <section class="sc-light-section" id="games">
+      <!-- SUPERCELL WHITE EDITORIAL NEWS & DEVLOG -->
+      <section class="sc-section-white" id="news">
         <div class="container">
-          <div class="sc-section-title">
+          <div class="sc-heading-center reveal">
+            <div class="eyebrow">Studio Dispatch</div>
+            <h2>Latest News</h2>
+          </div>
+          <div class="news-grid" id="news-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- OUR GAMES SHOWCASE -->
+      <section class="sc-section-frost" id="games">
+        <div class="container">
+          <div class="sc-heading-center reveal">
             <div class="eyebrow">Winterpaw Lineup</div>
             <h2>Our Games</h2>
           </div>
-          <div class="game-showcase-grid" id="game-grid" aria-live="polite"></div>
+          <div class="games-primary-grid" id="games-primary-grid"></div>
+          <div id="games-teaser-slot"></div>
         </div>
       </section>
 
-      <!-- Full-Width Feature Band 1: Games First -->
+      <!-- FULL-WIDTH FEATURE BAND 1: GAMES FIRST (DEEP NAVY) -->
       <section class="sc-band sc-band-navy" id="spotlight">
         <div class="container sc-band-inner">
-          <div class="sc-band-copy">
+          <div class="sc-band-copy reveal">
             <div class="band-kicker">Games First</div>
-            <h2>Games Built to Replay</h2>
+            <h2>Built to Replay.<br />Zero Bloat.</h2>
             <p>
-              Our dream is to craft tight, tactile games you keep coming back to — whether
-              it&rsquo;s a 3-minute local WLAN duel in Parcel Blast or scaling an isometric company
-              in CEO EMPIRE. Zero bloat, zero always-online nonsense.
+              Our mission is crafting tactile, snappy games that feel great from the first second —
+              whether you are trading 3+ chains over local WLAN in Parcel Blast or designing an
+              alpine HQ in CEO EMPIRE.
             </p>
             <div class="sc-band-actions">
               <a
                 class="pill-btn pill-white"
-                href="https://parcelblast.com"
+                href="https://parcelblast.com/en/"
                 target="_blank"
                 rel="noopener"
                 >Play Parcel Blast</a
               >
+              <a
+                class="pill-btn pill-outline-white"
+                href="https://parcelblast.com/leaderboard/?lang=en"
+                target="_blank"
+                rel="noopener"
+                >Live Leaderboard</a
+              >
             </div>
           </div>
-          <div class="sc-band-visual">
+
+          <div class="reveal">
             <div class="sc-band-frame">
               <img
-                src="./assets/games/parcel-blast-match.webp"
-                alt="Parcel Blast 1v1 puzzle gameplay"
+                src="./assets/games/parcel-blast/match.webp"
+                alt="Parcel Blast 1v1 puzzle board match"
+                loading="lazy"
               />
+            </div>
+            <div class="special-parcels-row">
+              <div class="special-mini">
+                <img
+                  src="./assets/games/parcel-blast/glitterbombe.webp"
+                  alt="Glitterbombe special parcel"
+                  loading="lazy"
+                />
+                <div>
+                  <strong>Glitterbombe</strong>
+                  <span>Blinds your rival&rsquo;s stack &amp; preview</span>
+                </div>
+              </div>
+              <div class="special-mini">
+                <img
+                  src="./assets/games/parcel-blast/schuettelkiste.webp"
+                  alt="Schüttelkiste special parcel"
+                  loading="lazy"
+                />
+                <div>
+                  <strong>Sch&uuml;ttelkiste</strong>
+                  <span>Scrambles the opponent&rsquo;s pile mid-combo</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Full-Width Feature Band 2: About Winterpaw Studio -->
+      <!-- FULL-WIDTH FEATURE BAND 2: ABOUT & PLAYTESTS (ALPINE PINE) -->
       <section class="sc-band sc-band-pine" id="about">
         <div class="container sc-band-inner">
-          <div class="sc-band-copy">
-            <div class="band-kicker">About Us</div>
-            <h2>Forged by Cid in Innsbruck</h2>
+          <div class="sc-band-copy reveal">
+            <div class="band-kicker">About Winterpaw Studio</div>
+            <h2>Forged by Cid<br />in Innsbruck</h2>
             <p>
-              Winterpaw Studio is an independent game forge in the Alps. Powered by our own in-house
-              simulation tech, sharp mechanics, and direct community feedback — small team energy,
-              big polish.
+              Winterpaw Studio is an independent game studio in the Austrian Alps. Powered by our
+              own deterministic in-house tech, sharp gameplay loops, and direct playtest feedback
+              from real players.
             </p>
             <div class="sc-band-actions">
-              <a class="pill-btn pill-white" href="./brand/">Brand Kit &amp; Assets</a>
-              <a class="pill-btn pill-outline-white" href="mailto:hello@winterpaw.studio"
-                >Contact Studio</a
+              <a
+                class="pill-btn pill-white"
+                href="mailto:hello@winterpaw.studio?subject=Winterpaw%20Studio%20Playtest%20List"
+                >Join Playtests</a
               >
+              <a class="pill-btn pill-outline-white" href="./brand/">Brand &amp; Press Kit</a>
             </div>
           </div>
-          <div class="sc-band-visual">
+
+          <div class="reveal">
             <div class="studio-badge-card">
               <img src="./assets/winterpaw-mark.png" alt="Winterpaw Studio mark" />
               <strong>winterpaw.studio</strong>
@@ -142,7 +206,7 @@
       </section>
     </main>
 
-    <!-- Game Detail Modal -->
+    <!-- GAME DETAIL & GALLERY MODAL -->
     <div
       class="modal-backdrop"
       id="game-modal"
@@ -151,40 +215,110 @@
       aria-labelledby="modal-title"
     >
       <div class="modal-dialog">
-        <div class="modal-banner">
+        <div class="modal-banner" id="modal-banner" title="Click for fullscreen view">
           <img id="modal-image" src="" alt="" />
+          <span class="modal-banner-caption" id="modal-caption"></span>
           <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">
             &times;
           </button>
         </div>
+        <div class="modal-thumbs" id="modal-thumbs"></div>
         <div class="modal-body">
           <h3 id="modal-title">Game</h3>
           <p class="modal-subtitle" id="modal-subtitle">Platform</p>
           <p class="modal-desc" id="modal-desc"></p>
           <ul class="modal-highlights" id="modal-highlights"></ul>
-          <div class="tag-row" id="modal-tags"></div>
+          <div class="store-row" id="modal-stores"></div>
           <div class="modal-actions" id="modal-actions"></div>
         </div>
       </div>
     </div>
 
-    <!-- Black Supercell-style Studio Footer -->
+    <!-- NEWS READER MODAL -->
+    <div
+      class="modal-backdrop"
+      id="news-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="news-modal-title"
+    >
+      <div class="modal-dialog">
+        <div class="modal-banner" style="cursor: default">
+          <img id="news-modal-image" src="" alt="" />
+          <button
+            class="modal-close"
+            id="news-modal-close"
+            type="button"
+            aria-label="Close article"
+          >
+            &times;
+          </button>
+        </div>
+        <div class="modal-body">
+          <p class="modal-subtitle" id="news-modal-meta">Studio</p>
+          <h3 id="news-modal-title">News Article</h3>
+          <div id="news-modal-content"></div>
+          <div class="modal-actions" id="news-modal-actions"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FULLSCREEN SCREENSHOT LIGHTBOX -->
+    <div
+      class="lightbox-backdrop"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Fullscreen screenshot viewer"
+    >
+      <button
+        class="modal-close"
+        id="lightbox-close"
+        type="button"
+        aria-label="Close fullscreen view"
+      >
+        &times;
+      </button>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="lightbox-bar">
+        <button class="arrow-btn" id="lightbox-prev" type="button" aria-label="Previous image">
+          &#8592;
+        </button>
+        <span id="lightbox-caption"></span>
+        <button class="arrow-btn" id="lightbox-next" type="button" aria-label="Next image">
+          &#8594;
+        </button>
+      </div>
+    </div>
+
+    <!-- SUPERCELL BLACK STUDIO FOOTER -->
     <footer class="site-footer">
       <div class="container">
-        <div class="footer-top">
+        <div class="footer-upper">
           <a class="brand-link" href="./">
             <img src="./assets/winterpaw-mark.png" alt="Winterpaw Studio" />
             <span>winterpaw<span class="dot-studio">.studio</span></span>
           </a>
+          <div>
+            <div class="footer-stores-label">Target Storefronts</div>
+            <div class="store-row" id="footer-stores"></div>
+          </div>
+        </div>
+
+        <div class="footer-mid">
           <div class="footer-links">
             <a href="#games">Games</a>
-            <a href="./brand/">Brand Kit</a>
+            <a href="#news">News</a>
+            <a href="./brand/">Brand &amp; Press Kit</a>
             <a href="./imprint/">Imprint</a>
             <a href="./privacy/">Privacy Policy</a>
             <a href="https://github.com/Loggableim" target="_blank" rel="noopener">GitHub</a>
             <a href="mailto:hello@winterpaw.studio">hello@winterpaw.studio</a>
           </div>
         </div>
+
         <div class="footer-bottom">
           <div>&copy; 2026 Winterpaw Studio &middot; Innsbruck, Austria</div>
           <div>
