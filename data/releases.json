@@ -1,5 +1,37 @@
 [
   {
+    "id": "the-last-100",
+    "name": "The Last 100",
+    "logo": null,
+    "genre": "Offline Bunker Survival Sim",
+    "status": "In Field QA",
+    "statusType": "soon",
+    "platform": "Android & iOS · 100% Offline",
+    "heroImage": "./assets/games/the-last-100/hero.webp",
+    "cardImage": "./assets/games/the-last-100/hero.webp",
+    "tagline": "Capacity is not a hope. Capacity is a seal. Lead your founding crew and keep your underground bunker alive offline.",
+    "summary": "When Ashfall buries the surface, the Last Compact seals one unfinished vault for 100 survivors. Assign your crew, balance air, water, food, and power, and endure every day offline.",
+    "highlights": [
+      "Keep oxygen, water, food, and power ledgers honest across a living cutaway bunker",
+      "Scavenge in Ruin Crawl, craft gear in the Workshop, earn fuel in Power Balance & fix pipes in Pipe Patch",
+      "Trade over Compact Radio, weigh refugees at the hatch, and defend the bunker in Raid Hold",
+      "100% offline with local saves, zero account requirement, and full German & English support"
+    ],
+    "stores": [
+      { "store": "google-play", "label": "Google Play", "sub": "Android · Field QA", "url": null },
+      { "store": "apple", "label": "App Store", "sub": "iOS · Coming Soon", "url": null }
+    ],
+    "primaryCta": { "label": "Join Field Playtest", "url": "mailto:hello@winterpaw.studio?subject=The%20Last%20100%20Playtest%20Request" },
+    "secondaryCta": null,
+    "screenshots": [
+      { "src": "./assets/games/the-last-100/hero.webp", "caption": "The Last 100 — Sealed Compact Bunker Cutaway" },
+      { "src": "./assets/games/the-last-100/hydroponics.webp", "caption": "Hydroponics Bay — Crew shifts keeping food & air running" },
+      { "src": "./assets/games/the-last-100/attack.webp", "caption": "Raid Hold — Defending the bunker hatch during surface raids" },
+      { "src": "./assets/games/the-last-100/refugee.webp", "caption": "Refugees at the Door — Tough choices when capacity is a seal" }
+    ],
+    "tags": ["Bunker Survival", "Offline", "Android", "iOS"]
+  },
+  {
     "id": "parcel-blast",
     "name": "Parcel Blast",
     "logo": "./assets/games/parcel-blast/logo.webp",
@@ -36,17 +68,17 @@
     "name": "CEO EMPIRE",
     "logo": null,
     "genre": "Isometric Company Simulation",
-    "status": "Coming Soon",
+    "status": "In Development",
     "statusType": "soon",
-    "platform": "PC / Desktop · Active Development",
+    "platform": "PC / Desktop · Isometric Tycoon",
     "heroImage": "./assets/games/ceo-empire/hero.webp",
     "cardImage": "./assets/games/ceo-empire/hero.webp",
-    "tagline": "Design, staff, and automate a living isometric headquarters from garage team to alpine tech powerhouse.",
-    "summary": "Build, scale, and automate your own isometric company headquarters — manage dev teams, glowing server rooms, rooftop lounges, and delivery drones.",
+    "tagline": "Design, staff, and scale an isometric company headquarters from scrappy startup to powerhouse.",
+    "summary": "An isometric company simulation built on our deterministic in-house simulation kernel. Expand floors, manage teams, and grow your business without predatory timers.",
     "highlights": [
-      "Cutaway isometric HQ builder with offices, server racks, boardrooms & drone logistics",
-      "Deterministic in-house simulation kernel for instant speed controls and rock-solid saves",
-      "Built for deep management loops without predatory timers or microtransactions"
+      "Isometric company headquarters simulation with teams, facilities & operations",
+      "Built on our deterministic in-house simulation kernel for reliable speed & saves",
+      "Currently in active development — more details coming soon"
     ],
     "stores": [
       { "store": "steam", "label": "Steam", "sub": "Coming Soon", "url": null },
@@ -55,37 +87,9 @@
     "primaryCta": { "label": "Join Playtest List", "url": "mailto:hello@winterpaw.studio?subject=CEO%20EMPIRE%20Playtest%20Request" },
     "secondaryCta": null,
     "screenshots": [
-      { "src": "./assets/games/ceo-empire/hero.webp", "caption": "CEO EMPIRE — Isometric Headquarters Diorama" },
-      { "src": "./assets/games/ceo-empire/floor.webp", "caption": "Golden Hour Command Floor — Dev Teams, Server Room & Drones" }
+      { "src": "./assets/games/ceo-empire/hero.webp", "caption": "CEO EMPIRE — Isometric Headquarters Concept" },
+      { "src": "./assets/games/ceo-empire/floor.webp", "caption": "CEO EMPIRE — Command Floor Concept" }
     ],
-    "tags": ["Simulation", "Isometric", "Tycoon", "Coming Soon"]
-  },
-  {
-    "id": "project-frost",
-    "name": "Project Frost",
-    "logo": null,
-    "genre": "Unannounced Title",
-    "status": "In the Forge",
-    "statusType": "secret",
-    "platform": "PC · Early Prototyping",
-    "heroImage": "./assets/games/project-frost/hero.webp",
-    "cardImage": "./assets/games/project-frost/hero.webp",
-    "tagline": "Something cold is heating up inside the Winterpaw forge. Stay close for our next reveal.",
-    "summary": "An unannounced Winterpaw Studio title currently in early prototyping in Innsbruck. Built around crisp gameplay loops and unmistakable alpine atmosphere.",
-    "highlights": [
-      "Early prototype currently being forged internally at Winterpaw Studio",
-      "Designed from day one around tactile controls, replayability, and zero fluff",
-      "Join the studio playtest list to be the first to see gameplay when the doors open"
-    ],
-    "stores": [
-      { "store": "steam", "label": "Steam", "sub": "TBA", "url": null },
-      { "store": "microsoft", "label": "Microsoft Store", "sub": "TBA", "url": null }
-    ],
-    "primaryCta": { "label": "Become a Playtester", "url": "mailto:hello@winterpaw.studio?subject=Winterpaw%20Studio%20Playtest%20Insider" },
-    "secondaryCta": null,
-    "screenshots": [
-      { "src": "./assets/games/project-frost/hero.webp", "caption": "Project Frost — Concept Teaser Key Art" }
-    ],
-    "tags": ["Unannounced", "In the Forge", "Playtests Soon"]
+    "tags": ["Simulation", "Isometric", "Tycoon", "In Dev"]
   }
 ]

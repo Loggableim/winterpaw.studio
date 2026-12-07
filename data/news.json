@@ -1,17 +1,17 @@
 [
   {
-    "id": "welcome-winterpaw",
-    "category": "Studio",
-    "date": "December 5, 2026",
-    "title": "Welcome to Winterpaw Studio",
-    "excerpt": "Introducing our dedicated independent game forge in Innsbruck — built around tight mechanics, replayability, and zero bloat.",
-    "image": "./assets/hero-games.webp",
+    "id": "the-last-100-field-qa",
+    "category": "The Last 100",
+    "date": "December 6, 2026",
+    "title": "Inside the Bunker: Field QA for The Last 100",
+    "excerpt": "Ashfall sealed the hatch for 100 survivors. Take a first look at our offline bunker survival sim featuring Ruin Crawl, Pipe Patch, and Raid Hold.",
+    "image": "./assets/games/the-last-100/hero.webp",
     "body": [
-      "Today we are officially opening the doors to winterpaw.studio — a dedicated home for every game forged by Cid in Innsbruck.",
-      "Over the last years we built tools, engines, and experiments across desktop and mobile. Winterpaw Studio brings our player-facing games under one focused label so every title gets the polish, clarity, and identity it deserves.",
-      "Our philosophy is simple: Games First. Snappy controls, clean offline and local-multiplayer experiences, zero predatory timers, and direct contact with the people building the game."
+      "\"Capacity is not a hope. Capacity is a seal.\" Set after Ashfall chokes the surface, The Last 100 puts you in charge of the founding crew of an unfinished Last Compact bunker under the old hydro works.",
+      "Every day tests your resource ledger across air, water, food, power, and gold. Send crews on Ruin Crawl runs for construction material, craft fire extinguishers in the Workshop, earn fuel in Power Balance, repair busted lines in Pipe Patch, negotiate over Compact Radio, and hold the hatch in Raid Hold.",
+      "Built in Godot for 100% offline mobile play with zero account lock-in and full German & English support, The Last 100 is currently going through Android Field QA ahead of Google Play and App Store release."
     ],
-    "cta": { "label": "Explore Brand & Press Kit", "url": "./brand/" }
+    "cta": { "label": "Request Playtest Access", "url": "mailto:hello@winterpaw.studio?subject=The%20Last%20100%20Playtest%20Request" }
   },
   {
     "id": "parcel-blast-prototype",
@@ -28,17 +28,17 @@
     "cta": { "label": "Play at parcelblast.com", "url": "https://parcelblast.com/en/" }
   },
   {
-    "id": "ceo-empire-first-look",
-    "category": "CEO EMPIRE",
-    "date": "December 4, 2026",
-    "title": "First Look: Scaling Your HQ in CEO EMPIRE",
-    "excerpt": "A sneak peek at our upcoming isometric company simulation — glowing server floors, bustling dev desks, and alpine views.",
-    "image": "./assets/games/ceo-empire/floor.webp",
+    "id": "welcome-winterpaw",
+    "category": "Studio",
+    "date": "December 5, 2026",
+    "title": "Welcome to Winterpaw Studio",
+    "excerpt": "Introducing our dedicated independent game forge in Innsbruck — built around tight mechanics, offline-first play, and zero bloat.",
+    "image": "./assets/hero-games.webp",
     "body": [
-      "CEO EMPIRE is our upcoming isometric company simulation built from the ground up on our deterministic in-house simulation kernel.",
-      "Start with a scrappy crew and grow floor by floor: lay out engineering bays, wire up green-lit server rooms, build glass boardrooms, keep morale high at the espresso bar, and coordinate rooftop delivery drones.",
-      "We are preparing closed early playtests ahead of our PC store debut on Steam and the Microsoft Store. Drop us a line at hello@winterpaw.studio if you want a seat in the first test wave."
+      "We are opening the doors to winterpaw.studio — the dedicated home for every game forged by Cid in Innsbruck.",
+      "From offline bunker survival in The Last 100 and local WLAN 1v1 puzzle duels in Parcel Blast to isometric company simulation in CEO EMPIRE, every Winterpaw release puts tight gameplay first.",
+      "Zero predatory timers, zero forced cloud accounts, and direct feedback straight from players in our playtest waves."
     ],
-    "cta": { "label": "Join Playtest List", "url": "mailto:hello@winterpaw.studio?subject=CEO%20EMPIRE%20Playtest%20Request" }
+    "cta": { "label": "Explore Brand & Press Kit", "url": "./brand/" }
   }
 ]

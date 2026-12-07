@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2.0",
+  "schema_version": "1.3.0",
   "studio": "winterpaw.studio",
   "display_name": "Winterpaw Studio",
   "focus": "Independent Game Studio",
@@ -41,11 +41,13 @@
     "favicon": "https://winterpaw.studio/favicon.png",
     "key_art": {
       "studio_hero": "https://winterpaw.studio/assets/hero-games.webp",
+      "the_last_100_hero": "https://winterpaw.studio/assets/games/the-last-100/hero.webp",
+      "the_last_100_hydroponics": "https://winterpaw.studio/assets/games/the-last-100/hydroponics.webp",
+      "the_last_100_attack": "https://winterpaw.studio/assets/games/the-last-100/attack.webp",
       "parcel_blast_hero": "https://winterpaw.studio/assets/games/parcel-blast/duell.webp",
       "parcel_blast_logo": "https://winterpaw.studio/assets/games/parcel-blast/logo.webp",
       "ceo_empire_hero": "https://winterpaw.studio/assets/games/ceo-empire/hero.webp",
-      "ceo_empire_floor": "https://winterpaw.studio/assets/games/ceo-empire/floor.webp",
-      "project_frost_hero": "https://winterpaw.studio/assets/games/project-frost/hero.webp"
+      "ceo_empire_floor": "https://winterpaw.studio/assets/games/ceo-empire/floor.webp"
     },
     "animations": [
       {

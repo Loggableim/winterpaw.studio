@@ -3,6 +3,7 @@
     steam: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.98 2a10 10 0 0 0-9.8 8.07l5.33 2.2a2.88 2.88 0 0 1 1.63-.5l2.38-3.44v-.05a3.77 3.77 0 1 1 3.77 3.77h-.09l-3.39 2.42c0 .05.01.1.01.15a2.89 2.89 0 0 1-5.73.54L2.3 13.6A10 10 0 1 0 11.98 2Zm-3.6 13.73-1.22-.5a2.18 2.18 0 0 0 4.02.27 2.17 2.17 0 0 0-1.15-2.86 2.15 2.15 0 0 0-1.1-.15l1.26.52a1.6 1.6 0 1 1-1.23 2.96l-.58-.24Zm9.42-7.45a2.52 2.52 0 1 0-5.04 0 2.52 2.52 0 0 0 5.04 0Zm-4.41 0a1.89 1.89 0 1 1 3.78 0 1.89 1.89 0 0 1-3.78 0Z"/></svg>`,
     microsoft: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h9.5v9.5H2V2Zm10.5 0H22v9.5h-9.5V2ZM2 12.5h9.5V22H2v-9.5Zm10.5 0H22V22h-9.5v-9.5Z"/></svg>`,
     "google-play": `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1Zm12.4 12.7-3.1-3.1v-.2l3.1-3.1.1.1 3.6 2.1c1 .6 1 1.5 0 2.1l-3.6 2.1-.1 0Zm-3.2-3.2L4.2 20.5c.4.4 1.1.4 1.9 0l9.8-5.6-3.1-3ZM15.9 9.1 6.1 3.5c-.8-.5-1.5-.4-1.9 0l8.6 8.6 3.1-3Z"/></svg>`,
+    apple: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.36 12.56c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.63-1.7-3.19-1.72-1.35-.14-2.66.8-3.35.8-.7 0-1.76-.78-2.9-.76-1.48.02-2.86.87-3.62 2.2-1.56 2.7-.4 6.7 1.1 8.88.74 1.07 1.62 2.27 2.78 2.23 1.12-.04 1.55-.72 2.91-.72 1.35 0 1.74.72 2.92.7 1.21-.02 1.98-1.09 2.71-2.16.86-1.26 1.21-2.48 1.23-2.54-.03-.01-2.45-.94-2.47-3.5Zm-2.2-6.52c.61-.74 1.02-1.77.91-2.8-.88.04-1.95.59-2.58 1.33-.56.65-1.06 1.7-.92 2.7.99.08 1.98-.5 2.59-1.23Z"/></svg>`,
   };
 
   function renderStoreBadge(entry) {
@@ -103,6 +104,7 @@
       { store: "steam", label: "Steam", sub: "PC · Upcoming", url: null },
       { store: "microsoft", label: "Microsoft Store", sub: "Windows", url: "https://parcelblast.com/en/" },
       { store: "google-play", label: "Google Play", sub: "Android", url: "https://parcelblast.com/en/" },
+      { store: "apple", label: "App Store", sub: "iOS · Upcoming", url: null },
     ]
       .map(renderStoreBadge)
       .join("");
@@ -284,6 +286,7 @@
     const secrets = games.filter((g) => g.statusType === "secret");
 
     if (gamesPrimaryGrid) {
+      gamesPrimaryGrid.classList.toggle("cols-3", primary.length === 3);
       gamesPrimaryGrid.innerHTML = primary
         .map((g) => {
           const shotCount = (g.screenshots || []).length;

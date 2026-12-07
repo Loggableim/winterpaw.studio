@@ -756,6 +756,11 @@ a.store-badge:hover {
   margin-bottom: 32px;
 }
 
+.games-primary-grid.cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
 .game-card {
   display: flex;
   flex-direction: column;
@@ -1742,6 +1747,7 @@ section.block {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .games-primary-grid,
+  .games-primary-grid.cols-3,
   .teaser-wide-card,
   .sc-band-inner,
   .brand-panel,
