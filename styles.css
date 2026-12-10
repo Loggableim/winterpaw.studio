@@ -988,6 +988,15 @@ a.store-badge:hover {
   color: var(--white);
 }
 
+.sc-band-obsidian {
+  background: linear-gradient(135deg, #0b0f14 0%, #2b2413 100%);
+  color: var(--white);
+}
+
+.sc-band-obsidian .sc-band-copy .band-kicker {
+  color: #d9b24a;
+}
+
 .sc-band-inner {
   display: grid;
   grid-template-columns: 1fr 1.05fr;
