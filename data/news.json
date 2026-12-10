@@ -1,5 +1,19 @@
 [
   {
+    "id": "craftera-open-source",
+    "category": "Craftera Engine",
+    "date": "December 10, 2026",
+    "title": "Craftera Engine: Our Game Engine Is Open Source & Free to Use",
+    "excerpt": "Deterministic simulation kernel, MCP server for LLM game dev, Godot 4 runtime — free under MIT for everyone.",
+    "image": "./assets/craftera/starter-card-tactics.png",
+    "body": [
+      "The engine behind our games is now open for everyone: Craftera is an AI-native game engine with a deterministic simulation kernel, a Godot 4 runtime, and an MCP server that lets any LLM build, validate, simulate, and screenshot games on its own.",
+      "Everything runs locally: deterministic simulation with seeded RNG and replay verification, procedural asset generation, live Godot 4.7 validation and rendering, and scripted playtests with balance sweeps. The screenshot above was generated end-to-end by the engine in under five seconds.",
+      "Craftera is free to use under the MIT license. Clone it from GitHub, follow the setup guide to connect your LLM of choice, and start building."
+    ],
+    "cta": { "label": "Open Craftera on GitHub", "url": "https://github.com/Loggableim/Craftera" }
+  },
+  {
     "id": "the-last-100-field-qa",
     "category": "The Last 100",
     "date": "December 6, 2026",
