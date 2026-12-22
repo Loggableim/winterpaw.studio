@@ -4,9 +4,9 @@
     "name": "The Last 100",
     "logo": null,
     "genre": "Offline Bunker Survival Sim",
-    "status": "In Field QA",
+    "status": "Release Candidate",
     "statusType": "soon",
-    "platform": "Android & iOS · 100% Offline",
+    "platform": "Windows & Android · 100% Offline",
     "heroImage": "./assets/games/the-last-100/hero.webp",
     "cardImage": "./assets/games/the-last-100/hero.webp",
     "tagline": "Capacity is not a hope. Capacity is a seal. Lead your founding crew and keep your underground bunker alive offline.",
@@ -15,21 +15,23 @@
       "Keep oxygen, water, food, and power ledgers honest across a living cutaway bunker",
       "Scavenge in Ruin Crawl, craft gear in the Workshop, earn fuel in Power Balance & fix pipes in Pipe Patch",
       "Trade over Compact Radio, weigh refugees at the hatch, and defend the bunker in Raid Hold",
-      "100% offline with local saves, zero account requirement, and full German & English support"
+      "18-track original soundtrack, bilingual DE/EN voice & UI, zero account requirement, 100% offline saves",
+      "Fair pricing: Windows one-time purchase (€9.99 / $9.99, always ad-free); Android free with 1st month ad-free"
     ],
     "stores": [
-      { "store": "google-play", "label": "Google Play", "sub": "Android · Field QA", "url": null },
+      { "store": "microsoft", "label": "Microsoft Store", "sub": "Windows · €9.99 Ad-Free", "url": null },
+      { "store": "google-play", "label": "Google Play", "sub": "Android · Free · 1st Mo Ad-Free", "url": null },
       { "store": "apple", "label": "App Store", "sub": "iOS · Coming Soon", "url": null }
     ],
-    "primaryCta": { "label": "Join Field Playtest", "url": "mailto:hello@winterpaw.studio?subject=The%20Last%20100%20Playtest%20Request" },
-    "secondaryCta": null,
+    "primaryCta": { "label": "Support & Playtest Contact", "url": "mailto:hello@winterpaw.studio?subject=The%20Last%20100%20Release%20Inquiry" },
+    "secondaryCta": { "label": "Privacy & Support", "url": "./privacy/the-last-100/" },
     "screenshots": [
       { "src": "./assets/games/the-last-100/hero.webp", "caption": "The Last 100 — Sealed Compact Bunker Cutaway" },
       { "src": "./assets/games/the-last-100/hydroponics.webp", "caption": "Hydroponics Bay — Crew shifts keeping food & air running" },
       { "src": "./assets/games/the-last-100/attack.webp", "caption": "Raid Hold — Defending the bunker hatch during surface raids" },
       { "src": "./assets/games/the-last-100/refugee.webp", "caption": "Refugees at the Door — Tough choices when capacity is a seal" }
     ],
-    "tags": ["Bunker Survival", "Offline", "Android", "iOS"]
+    "tags": ["Bunker Survival", "Offline", "Windows", "Android"]
   },
   {
     "id": "parcel-blast",

@@ -1,5 +1,19 @@
 [
   {
+    "id": "the-last-100-release-prep",
+    "category": "The Last 100",
+    "date": "December 22, 2026",
+    "title": "The Last 100 Enters Release Prep: Bilingual Trailer, 18-Track OST & Fair Store Pricing",
+    "excerpt": "Final Windows & Android release preparations are underway — featuring our 1950→2050 cinematic intro trailer (DE/EN), 18-track OST, and transparent pricing.",
+    "image": "./assets/games/the-last-100/hero.webp",
+    "body": [
+      "The Last 100 is locking in its final release package for Windows (Microsoft Store) and Android (Google Play). Alongside our latest gameplay and stability milestones, we have completed the bilingual 1950→2050 cinematic intro trailer (German & English), an 18-track original bunker soundtrack, and a 48-cue industrial SFX library.",
+      "We are also publishing our binding, player-first pricing model upfront: on Microsoft Store for Windows, The Last 100 is a single €9.99 / $9.99 purchase with zero ads forever. On Google Play for Android, everyone plays completely ad-free for the first calendar month — after that, occasional return-from-expedition ads can be removed via an optional €0.99 / $0.99 monthly plan or a single €9.99 / $9.99 lifetime unlock.",
+      "As with every Winterpaw Studio release, your bunker save stays 100% local on your device with no forced accounts. Read our dedicated privacy and support page for full details."
+    ],
+    "cta": { "label": "Privacy & Support Details", "url": "./privacy/the-last-100/" }
+  },
+  {
     "id": "craftera-open-source",
     "category": "Craftera Engine",
     "date": "December 10, 2026",
