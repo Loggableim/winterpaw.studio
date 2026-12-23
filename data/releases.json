@@ -38,32 +38,33 @@
     "name": "Parcel Blast",
     "logo": "./assets/games/parcel-blast/logo.webp",
     "genre": "1v1 Arcade Puzzle",
-    "status": "Live Prototype",
+    "status": "Release",
     "statusType": "live",
-    "platform": "Windows & Android · Solo & Local WLAN",
+    "platform": "Windows & Android · Online Ranked, Solo & LAN",
     "heroImage": "./assets/games/parcel-blast/duell.webp",
     "cardImage": "./assets/games/parcel-blast/duell.webp",
-    "tagline": "Rotate falling parcel pairs, trigger color chains, and bury your rival's stack in local 1v1 WLAN duels.",
-    "summary": "Rotate falling parcel pairs, trigger explosive color chains, and rattle your rival's stack. Play solo against Sprinter or go head-to-head in the same WLAN.",
+    "tagline": "Aim, rotate, and launch parcel pairs in 7×11 1v1 puzzle duels — with 12 couriers, 9 tactical weapon boxes, and ranked online seasons.",
+    "summary": "Outsmart rivals in fast upward-launch 1v1 puzzle duels on a 7×11 board. Trigger cascading color chains, unleash nine tactical weapon boxes, master 12 couriers with signature quirks, clear the 12-floor Depot Campaign, and climb quarterly online leaderboards.",
     "highlights": [
-      "Snap-tight falling-parcel color chains with escalating Spill attacks",
-      "Unlock chaotic special parcels on 3+ chains: Glitterbombe & Schüttelkiste",
-      "Play solo against Sprinter AI, chase the live leaderboard, or duel locally over WLAN"
+      "Upward-launch 7×11 1v1 puzzle duels with cascading color chains, Signal Jammer, and Clutch Saves",
+      "12 playable couriers with balanced signature quirks and 10 Mastery levels per courier",
+      "9 tactical weapon boxes (Glitter Bomb, Shake Crate, Stone Crate, Freezer, Magnet, Express, Paint, Tornado, Golden Parcel)",
+      "12-floor Depot Campaign, Daily/Weekly Challenges & XP levels, and platform-native Cloud Save",
+      "Encrypted WSS Ranked Online Duels with Quarterly Seasons, QR invites, and offline Local Wi-Fi LAN"
     ],
     "stores": [
-      { "store": "microsoft", "label": "Microsoft Store", "sub": "Windows Prototype Live", "url": "https://parcelblast.com/en/" },
-      { "store": "google-play", "label": "Google Play", "sub": "Android APK Prototype", "url": "https://parcelblast.com/en/" },
-      { "store": "steam", "label": "Steam", "sub": "Coming Soon", "url": null }
+      { "store": "microsoft", "label": "Microsoft Store", "sub": "Windows · Free", "url": "https://apps.microsoft.com/detail/9NF17ZG3VD9V" },
+      { "store": "google-play", "label": "Android APK", "sub": "Android 7+ · Direct APK", "url": "https://parcelblast.com/android-test/" }
     ],
     "primaryCta": { "label": "Visit parcelblast.com", "url": "https://parcelblast.com/en/" },
     "secondaryCta": { "label": "Live Leaderboard", "url": "https://parcelblast.com/leaderboard/?lang=en" },
     "screenshots": [
       { "src": "./assets/games/parcel-blast/duell.webp", "caption": "Parcel Blast — Key Art Duel Arena" },
-      { "src": "./assets/games/parcel-blast/match.webp", "caption": "1v1 Match View — Chains, Preview & Incoming Spill" },
-      { "src": "./assets/games/parcel-blast/glitterbombe.webp", "caption": "Special Parcel: Glitterbombe — Blinds the rival board" },
-      { "src": "./assets/games/parcel-blast/schuettelkiste.webp", "caption": "Special Parcel: Schüttelkiste — Scrambles the rival stack" }
+      { "src": "./assets/games/parcel-blast/match.webp", "caption": "1v1 Match View — Chains, Signal Jammer & Incoming Spill" },
+      { "src": "./assets/games/parcel-blast/glitterbombe.webp", "caption": "Special Parcel: Glitter Bomb — Obscures the rival board" },
+      { "src": "./assets/games/parcel-blast/schuettelkiste.webp", "caption": "Special Parcel: Shake Crate — Scrambles the rival stack" }
     ],
-    "tags": ["1v1 Puzzle", "Local WLAN", "Windows", "Android"]
+    "tags": ["1v1 Puzzle Duel", "Online Ranked", "Local LAN", "Windows", "Android"]
   },
   {
     "id": "ceo-empire",

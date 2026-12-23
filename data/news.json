@@ -1,5 +1,19 @@
 [
   {
+    "id": "parcel-blast-production-release",
+    "category": "Parcel Blast",
+    "date": "December 23, 2026",
+    "title": "Parcel Blast Production Release: 12 Courier Quirks, Challenges & XP, Quarterly Seasons & Cloud Save",
+    "excerpt": "Parcel Blast launches in production on Windows and Android with 12 courier signature quirks, Daily & Weekly Challenges, Quarterly Ranked Seasons, Cloud Save, and 16 languages.",
+    "image": "./assets/games/parcel-blast/duell.webp",
+    "body": [
+      "Parcel Blast is now in full production on Windows via the Microsoft Store and on Android via parcelblast.com. Launch parcel pairs upward on a 7×11 board, detonate color-matched glow groups, charge your Signal Jammer, and unleash nine tactical weapon boxes—from Glitter Bomb and Shake Crate to Stone Crate, Freeze Pack, Magnet Box, Express Delivery, Paint Bomb, Tornado, and Golden Parcel.",
+      "Every one of the 12 playable couriers now enters Solo, Campaign, LAN, and Ranked Online duels with a balanced signature quirk or starting special box. Alongside the 12-floor Depot Campaign and adaptive Solo Elo, new Daily and Weekly Challenges award account XP and level progression.",
+      "Competitive online play runs over encrypted WSS with official Quarterly Seasons displayed live on the leaderboard, QR and invite-code rooms, offline Local Wi-Fi LAN duels, platform-native Cloud Save with offline conflict resolution, and complete 16-language support."
+    ],
+    "cta": { "label": "Get on Microsoft Store", "url": "https://apps.microsoft.com/detail/9NF17ZG3VD9V" }
+  },
+  {
     "id": "the-last-100-release-prep",
     "category": "The Last 100",
     "date": "December 22, 2026",
@@ -42,20 +56,6 @@
     "cta": { "label": "Request Playtest Access", "url": "mailto:hello@winterpaw.studio?subject=The%20Last%20100%20Playtest%20Request" }
   },
   {
-    "id": "parcel-blast-prototype",
-    "category": "Parcel Blast",
-    "date": "December 3, 2026",
-    "title": "Parcel Blast Prototype Live on Windows & Android",
-    "excerpt": "Stack colorful falling parcels, chain 3+ combos to drop Glitterbombe & Schüttelkiste specials, and duel locally on WLAN.",
-    "image": "./assets/games/parcel-blast/match.webp",
-    "body": [
-      "The playable prototype of Parcel Blast is out now for Windows and Android via parcelblast.com — letting you test our fast-paced 1v1 puzzle loop solo against Sprinter AI or head-to-head with a friend on the same local WLAN.",
-      "Every match rewards bold setups: align four matching parcels to clear them, cascade falling blocks into multi-step chains, and send heavy Spill blocks straight onto your opponent's board.",
-      "Hit a 3+ chain and your next pair drops a special parcel — blind your rival with the Glitterbombe or scramble their entire stack with the Schüttelkiste. Try it now and post your best run on the live leaderboard!"
-    ],
-    "cta": { "label": "Play at parcelblast.com", "url": "https://parcelblast.com/en/" }
-  },
-  {
     "id": "welcome-winterpaw",
     "category": "Studio",
     "date": "December 5, 2026",
@@ -64,7 +64,7 @@
     "image": "./assets/hero-games.webp",
     "body": [
       "We are opening the doors to winterpaw.studio — the dedicated home for every game forged by Cid in Innsbruck.",
-      "From offline bunker survival in The Last 100 and local WLAN 1v1 puzzle duels in Parcel Blast to isometric company simulation in CEO EMPIRE, every Winterpaw release puts tight gameplay first.",
+      "From offline bunker survival in The Last 100 and fast 1v1 puzzle duels in Parcel Blast to isometric company simulation in CEO EMPIRE, every Winterpaw release puts tight gameplay first.",
       "Zero predatory timers, zero forced cloud accounts, and direct feedback straight from players in our playtest waves."
     ],
     "cta": { "label": "Explore Brand & Press Kit", "url": "./brand/" }
